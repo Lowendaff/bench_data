@@ -191,7 +191,7 @@
       "group": "china",
       "name": "Guangzhou Mobile CMNET",
       "asn": 9808,
-      "ipv4": "ipv4.can-9808.endpoint.nxtrace.org",
+      "ipv4": "gd-cm-v4.ip.zstaticcdn.com",
       "ipv6": "ipv6.can-9808.endpoint.nxtrace.org",
       "default": true,
       "tcp": {
