@@ -64,7 +64,7 @@
       "group": "china",
       "name": "Beijing Mobile CMIN2",
       "asn": 58807,
-      "ipv4": "111.11.26.126",
+      "ipv4": "111.13.60.33",
       "default": true,
       "tcp": {
         "ipv4": 65499
