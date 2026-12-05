@@ -29,11 +29,11 @@
       "group": "china",
       "name": "Beijing Unicom 169",
       "asn": 4837,
-      "ipv4": "119.250.10.100",
+      "ipv4": "61.135.214.54",
       "ipv6": "ipv6.pek-4837.endpoint.nxtrace.org",
       "default": true,
       "tcp": {
-        "ipv4": 443
+        "ipv4": 65499
       }
     },
     {
@@ -64,7 +64,7 @@
       "group": "china",
       "name": "Beijing Mobile CMIN2",
       "asn": 58807,
-      "ipv4": "111.13.60.33",
+      "ipv4": "111.31.13.134",
       "default": true,
       "tcp": {
         "ipv4": 65499
