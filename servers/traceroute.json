@@ -110,7 +110,7 @@
       "group": "china",
       "name": "Shanghai Unicom 9929",
       "asn": 9929,
-      "ipv4": "210.13.66.238",
+      "ipv4": "ipv4.sha-9929.endpoint.nxtrace.org",
       "ipv6": "ipv6.sha-9929.endpoint.nxtrace.org",
       "default": true,
       "tcp": {
