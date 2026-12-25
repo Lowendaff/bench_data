@@ -14,7 +14,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 182.45,
+      "rtt_ms": 182.41,
       "failures": 0
     },
     {
@@ -30,7 +30,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 176.39,
+      "rtt_ms": 177.83,
       "failures": 0
     },
     {
@@ -46,7 +46,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 169.12,
+      "rtt_ms": 172.49,
       "failures": 0
     },
     {
@@ -55,14 +55,14 @@
       "host": "ah-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "39.145.18.121",
+      "resolved_ip": "39.145.18.64",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 170.93,
+      "rtt_ms": 174.09,
       "failures": 0
     },
     {
@@ -126,7 +126,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 228.47,
+      "rtt_ms": 230.38,
       "failures": 0
     },
     {
@@ -142,7 +142,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 219.0,
+      "rtt_ms": 219.15,
       "failures": 0
     },
     {
@@ -158,7 +158,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 258.49,
+      "rtt_ms": 268.42,
       "failures": 0
     },
     {
@@ -167,14 +167,14 @@
       "host": "ah-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "117.68.18.124",
+      "resolved_ip": "117.68.20.181",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": false,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 214.27,
+      "rtt_ms": 215.69,
       "failures": 0
     },
     {
@@ -215,7 +215,7 @@
       "host": "ah-ct-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "240e:960:200:5b:8000:0:b00:11",
+      "resolved_ip": "240e:958:2004:1:8000:0:b00:50",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -238,7 +238,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 197.1,
+      "rtt_ms": 202.79,
       "failures": 0
     },
     {
@@ -254,7 +254,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 200.82,
+      "rtt_ms": 204.78,
       "failures": 0
     },
     {
@@ -270,7 +270,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 196.95,
+      "rtt_ms": 201.56,
       "failures": 0
     },
     {
@@ -279,14 +279,14 @@
       "host": "ah-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "112.132.39.247",
+      "resolved_ip": "112.132.39.144",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 199.91,
+      "rtt_ms": 205.39,
       "failures": 0
     },
     {
@@ -350,7 +350,7 @@
       "bgp_ok": false,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 183.69,
+      "rtt_ms": 187.35,
       "failures": 0
     },
     {
@@ -365,8 +365,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9996,
-      "rtt_ms": 184.72,
+      "ema_up": 0.9997,
+      "rtt_ms": 186.02,
       "failures": 0
     },
     {
@@ -382,7 +382,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 231.27,
+      "rtt_ms": 232.01,
       "failures": 0
     },
     {
@@ -397,8 +397,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9666,
-      "rtt_ms": 180.03,
+      "ema_up": 0.9749,
+      "rtt_ms": 182.73,
       "failures": 0
     },
     {
@@ -446,7 +446,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 183.19,
+      "rtt_ms": 186.26,
       "failures": 0
     },
     {
@@ -462,7 +462,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 185.22,
+      "rtt_ms": 188.63,
       "failures": 0
     },
     {
@@ -478,7 +478,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 173.66,
+      "rtt_ms": 176.99,
       "failures": 0
     },
     {
@@ -493,8 +493,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
-      "ema_up": 0.6922,
-      "rtt_ms": 337.33,
+      "ema_up": 0.7692,
+      "rtt_ms": 302.93,
       "failures": 0
     },
     {
@@ -510,7 +510,7 @@
       "bgp_ok": true,
       "bgp_dom": 4809,
       "ema_up": 0.9999,
-      "rtt_ms": 226.67,
+      "rtt_ms": 229.79,
       "failures": 0
     },
     {
@@ -542,7 +542,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 219.53,
+      "rtt_ms": 222.07,
       "failures": 0
     },
     {
@@ -557,8 +557,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.6714,
-      "rtt_ms": 219.01,
+      "ema_up": 0.7535,
+      "rtt_ms": 226.87,
       "failures": 0
     },
     {
@@ -567,14 +567,14 @@
       "host": "ks3-cn-beijing.ksyuncs.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "110.43.121.158",
+      "resolved_ip": "110.43.121.116",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 234.84,
+      "rtt_ms": 241.72,
       "failures": 0
     },
     {
@@ -590,7 +590,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 224.57,
+      "rtt_ms": 225.99,
       "failures": 0
     },
     {
@@ -638,7 +638,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 209.03,
+      "rtt_ms": 213.93,
       "failures": 0
     },
     {
@@ -654,7 +654,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 203.03,
+      "rtt_ms": 207.5,
       "failures": 0
     },
     {
@@ -670,7 +670,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 1222.34,
+      "rtt_ms": 1236.84,
       "failures": 0
     },
     {
@@ -718,7 +718,7 @@
       "bgp_ok": true,
       "bgp_dom": 9929,
       "ema_up": 0.9999,
-      "rtt_ms": 224.27,
+      "rtt_ms": 225.41,
       "failures": 0
     },
     {
@@ -750,7 +750,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 222.81,
+      "rtt_ms": 226.39,
       "failures": 0
     },
     {
@@ -766,7 +766,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 226.95,
+      "rtt_ms": 231.04,
       "failures": 0
     },
     {
@@ -814,7 +814,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 270.11,
+      "rtt_ms": 278.55,
       "failures": 0
     },
     {
@@ -829,8 +829,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9985,
-      "rtt_ms": 236.1,
+      "ema_up": 0.9989,
+      "rtt_ms": 241.17,
       "failures": 0
     },
     {
@@ -878,7 +878,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 209.85,
+      "rtt_ms": 215.75,
       "failures": 0
     },
     {
@@ -894,7 +894,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 209.09,
+      "rtt_ms": 213.82,
       "failures": 0
     },
     {
@@ -942,7 +942,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 175.31,
+      "rtt_ms": 179.73,
       "failures": 0
     },
     {
@@ -958,7 +958,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 205.83,
+      "rtt_ms": 214.13,
       "failures": 0
     },
     {
@@ -974,7 +974,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 208.31,
+      "rtt_ms": 214.35,
       "failures": 0
     },
     {
@@ -990,7 +990,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 193.17,
+      "rtt_ms": 194.84,
       "failures": 0
     },
     {
@@ -1032,14 +1032,14 @@
       "port": 65499,
       "source": "taier",
       "resolved_ip": "120.39.183.250",
-      "tcp_ok": false,
-      "tcp_mode": "down",
+      "tcp_ok": true,
+      "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.2135,
-      "rtt_ms": 279.12,
-      "failures": 3
+      "ema_up": 0.4101,
+      "rtt_ms": 270.81,
+      "failures": 0
     },
     {
       "slot": "cn-fj-ct",
@@ -1054,7 +1054,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 222.35,
+      "rtt_ms": 225.21,
       "failures": 0
     },
     {
@@ -1070,7 +1070,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 211.24,
+      "rtt_ms": 213.65,
       "failures": 0
     },
     {
@@ -1085,8 +1085,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.998,
-      "rtt_ms": 217.83,
+      "ema_up": 0.9985,
+      "rtt_ms": 220.13,
       "failures": 0
     },
     {
@@ -1134,7 +1134,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 194.35,
+      "rtt_ms": 199.5,
       "failures": 0
     },
     {
@@ -1150,7 +1150,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 205.71,
+      "rtt_ms": 209.88,
       "failures": 0
     },
     {
@@ -1230,7 +1230,7 @@
       "bgp_ok": false,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 209.85,
+      "rtt_ms": 213.93,
       "failures": 0
     },
     {
@@ -1246,7 +1246,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 241.36,
+      "rtt_ms": 236.91,
       "failures": 0
     },
     {
@@ -1262,7 +1262,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 213.39,
+      "rtt_ms": 217.25,
       "failures": 0
     },
     {
@@ -1326,7 +1326,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 223.64,
+      "rtt_ms": 226.2,
       "failures": 0
     },
     {
@@ -1342,7 +1342,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 214.06,
+      "rtt_ms": 218.27,
       "failures": 0
     },
     {
@@ -1357,9 +1357,9 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
-      "ema_up": 0.3107,
+      "ema_up": 0.233,
       "rtt_ms": 453.51,
-      "failures": 2
+      "failures": 3
     },
     {
       "slot": "cn-gd-cn2-4809",
@@ -1390,7 +1390,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 239.79,
+      "rtt_ms": 248.75,
       "failures": 0
     },
     {
@@ -1406,7 +1406,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 196.01,
+      "rtt_ms": 200.01,
       "failures": 0
     },
     {
@@ -1415,14 +1415,14 @@
       "host": "gd-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "14.22.119.34",
+      "resolved_ip": "14.22.119.35",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": false,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 202.62,
+      "rtt_ms": 207.05,
       "failures": 0
     },
     {
@@ -1438,7 +1438,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 314.15,
+      "rtt_ms": 289.26,
       "failures": 0
     },
     {
@@ -1502,7 +1502,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 202.1,
+      "rtt_ms": 206.33,
       "failures": 0
     },
     {
@@ -1518,7 +1518,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 195.69,
+      "rtt_ms": 200.62,
       "failures": 0
     },
     {
@@ -1534,7 +1534,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 236.18,
+      "rtt_ms": 241.93,
       "failures": 0
     },
     {
@@ -1543,15 +1543,15 @@
       "host": "gd-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "58.253.212.198",
-      "tcp_ok": false,
-      "tcp_mode": "down",
+      "resolved_ip": "122.13.24.8",
+      "tcp_ok": true,
+      "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.7499,
-      "rtt_ms": 219.78,
-      "failures": 1
+      "ema_up": 0.8124,
+      "rtt_ms": 218.12,
+      "failures": 0
     },
     {
       "slot": "cn-gd-cu",
@@ -1592,14 +1592,14 @@
       "port": 80,
       "source": "seed",
       "resolved_ip": "58.248.42.9",
-      "tcp_ok": true,
-      "tcp_mode": "rst",
+      "tcp_ok": false,
+      "tcp_mode": "down",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9929,
-      "ema_up": 0.7174,
+      "ema_up": 0.5381,
       "rtt_ms": 208.81,
-      "failures": 0
+      "failures": 1
     },
     {
       "slot": "cn-gs-cm",
@@ -1613,9 +1613,9 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.1951,
+      "ema_up": 0.1463,
       "rtt_ms": 244.25,
-      "failures": 4
+      "failures": 5
     },
     {
       "slot": "cn-gs-cm",
@@ -1630,7 +1630,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 194.1,
+      "rtt_ms": 194.56,
       "failures": 0
     },
     {
@@ -1646,7 +1646,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 198.94,
+      "rtt_ms": 207.38,
       "failures": 0
     },
     {
@@ -1662,7 +1662,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 193.25,
+      "rtt_ms": 197.59,
       "failures": 0
     },
     {
@@ -1726,7 +1726,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 242.66,
+      "rtt_ms": 244.48,
       "failures": 0
     },
     {
@@ -1742,7 +1742,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 244.49,
+      "rtt_ms": 249.3,
       "failures": 0
     },
     {
@@ -1758,7 +1758,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 240.07,
+      "rtt_ms": 242.69,
       "failures": 0
     },
     {
@@ -1774,7 +1774,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 232.34,
+      "rtt_ms": 232.78,
       "failures": 0
     },
     {
@@ -1838,7 +1838,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 223.8,
+      "rtt_ms": 229.91,
       "failures": 0
     },
     {
@@ -1854,7 +1854,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 220.08,
+      "rtt_ms": 226.58,
       "failures": 0
     },
     {
@@ -1870,7 +1870,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 211.51,
+      "rtt_ms": 215.42,
       "failures": 0
     },
     {
@@ -1886,7 +1886,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 213.1,
+      "rtt_ms": 217.55,
       "failures": 0
     },
     {
@@ -1950,7 +1950,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 218.56,
+      "rtt_ms": 224.21,
       "failures": 0
     },
     {
@@ -1966,7 +1966,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 215.93,
+      "rtt_ms": 221.45,
       "failures": 0
     },
     {
@@ -2014,7 +2014,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 250.04,
+      "rtt_ms": 257.74,
       "failures": 0
     },
     {
@@ -2030,7 +2030,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 217.98,
+      "rtt_ms": 219.9,
       "failures": 0
     },
     {
@@ -2078,7 +2078,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 205.07,
+      "rtt_ms": 210.9,
       "failures": 0
     },
     {
@@ -2093,8 +2093,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.994,
-      "rtt_ms": 207.11,
+      "ema_up": 0.9955,
+      "rtt_ms": 213.81,
       "failures": 0
     },
     {
@@ -2142,7 +2142,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 223.0,
+      "rtt_ms": 227.07,
       "failures": 0
     },
     {
@@ -2158,7 +2158,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 200.18,
+      "rtt_ms": 204.6,
       "failures": 0
     },
     {
@@ -2206,7 +2206,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 415.19,
+      "rtt_ms": 368.06,
       "failures": 0
     },
     {
@@ -2222,7 +2222,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 215.03,
+      "rtt_ms": 217.97,
       "failures": 0
     },
     {
@@ -2270,7 +2270,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 204.16,
+      "rtt_ms": 209.71,
       "failures": 0
     },
     {
@@ -2286,7 +2286,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 209.14,
+      "rtt_ms": 213.92,
       "failures": 0
     },
     {
@@ -2366,7 +2366,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 177.32,
+      "rtt_ms": 182.92,
       "failures": 0
     },
     {
@@ -2382,7 +2382,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 187.25,
+      "rtt_ms": 188.24,
       "failures": 0
     },
     {
@@ -2424,14 +2424,14 @@
       "port": 65499,
       "source": "taier",
       "resolved_ip": "171.8.150.138",
-      "tcp_ok": true,
-      "tcp_mode": "open",
+      "tcp_ok": false,
+      "tcp_mode": "down",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.8343,
+      "ema_up": 0.6257,
       "rtt_ms": 315.42,
-      "failures": 0
+      "failures": 1
     },
     {
       "slot": "cn-ha-ct",
@@ -2446,7 +2446,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 500.3,
+      "rtt_ms": 434.0,
       "failures": 0
     },
     {
@@ -2494,7 +2494,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 207.85,
+      "rtt_ms": 213.04,
       "failures": 0
     },
     {
@@ -2510,7 +2510,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 207.04,
+      "rtt_ms": 213.79,
       "failures": 0
     },
     {
@@ -2526,7 +2526,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 201.22,
+      "rtt_ms": 204.83,
       "failures": 0
     },
     {
@@ -2542,7 +2542,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 201.01,
+      "rtt_ms": 206.84,
       "failures": 0
     },
     {
@@ -2606,7 +2606,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 176.28,
+      "rtt_ms": 179.96,
       "failures": 0
     },
     {
@@ -2615,14 +2615,14 @@
       "host": "hb-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "111.48.110.69",
+      "resolved_ip": "111.48.110.50",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 176.6,
+      "rtt_ms": 179.65,
       "failures": 0
     },
     {
@@ -2669,8 +2669,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.998,
-      "rtt_ms": 225.35,
+      "ema_up": 0.9985,
+      "rtt_ms": 231.46,
       "failures": 0
     },
     {
@@ -2686,7 +2686,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 229.49,
+      "rtt_ms": 238.96,
       "failures": 0
     },
     {
@@ -2702,7 +2702,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 222.08,
+      "rtt_ms": 224.15,
       "failures": 0
     },
     {
@@ -2717,8 +2717,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9985,
-      "rtt_ms": 219.57,
+      "ema_up": 0.9989,
+      "rtt_ms": 221.91,
       "failures": 0
     },
     {
@@ -2766,7 +2766,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 194.06,
+      "rtt_ms": 199.89,
       "failures": 0
     },
     {
@@ -2775,14 +2775,14 @@
       "host": "hb-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "220.202.13.144",
+      "resolved_ip": "220.202.13.176",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 201.09,
+      "rtt_ms": 206.14,
       "failures": 0
     },
     {
@@ -2830,7 +2830,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 183.19,
+      "rtt_ms": 186.26,
       "failures": 0
     },
     {
@@ -2839,14 +2839,14 @@
       "host": "he-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "111.62.113.2",
+      "resolved_ip": "111.63.63.208",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 183.43,
+      "rtt_ms": 186.01,
       "failures": 0
     },
     {
@@ -2894,7 +2894,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 277.75,
+      "rtt_ms": 287.51,
       "failures": 0
     },
     {
@@ -2904,14 +2904,14 @@
       "port": 443,
       "source": "zstatic",
       "resolved_ip": "219.148.62.1",
-      "tcp_ok": true,
-      "tcp_mode": "open",
+      "tcp_ok": false,
+      "tcp_mode": "down",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.768,
+      "ema_up": 0.576,
       "rtt_ms": 331.81,
-      "failures": 0
+      "failures": 1
     },
     {
       "slot": "cn-he-ct",
@@ -2958,7 +2958,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 208.41,
+      "rtt_ms": 213.82,
       "failures": 0
     },
     {
@@ -2967,14 +2967,14 @@
       "host": "he-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "110.249.198.59",
+      "resolved_ip": "110.249.198.53",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 245.58,
+      "rtt_ms": 245.73,
       "failures": 0
     },
     {
@@ -3022,7 +3022,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 219.33,
+      "rtt_ms": 225.35,
       "failures": 0
     },
     {
@@ -3037,8 +3037,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.998,
-      "rtt_ms": 213.0,
+      "ema_up": 0.9985,
+      "rtt_ms": 217.41,
       "failures": 0
     },
     {
@@ -3086,7 +3086,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 204.06,
+      "rtt_ms": 207.74,
       "failures": 0
     },
     {
@@ -3101,8 +3101,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.994,
-      "rtt_ms": 394.76,
+      "ema_up": 0.9955,
+      "rtt_ms": 350.67,
       "failures": 0
     },
     {
@@ -3150,7 +3150,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 204.84,
+      "rtt_ms": 208.53,
       "failures": 0
     },
     {
@@ -3166,7 +3166,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 210.96,
+      "rtt_ms": 214.27,
       "failures": 0
     },
     {
@@ -3214,7 +3214,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 192.35,
+      "rtt_ms": 200.16,
       "failures": 0
     },
     {
@@ -3230,7 +3230,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 195.13,
+      "rtt_ms": 198.79,
       "failures": 0
     },
     {
@@ -3246,7 +3246,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 202.42,
+      "rtt_ms": 205.71,
       "failures": 0
     },
     {
@@ -3262,7 +3262,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 384.98,
+      "rtt_ms": 340.57,
       "failures": 0
     },
     {
@@ -3320,14 +3320,14 @@
       "port": 65499,
       "source": "taier",
       "resolved_ip": "112.100.10.234",
-      "tcp_ok": false,
-      "tcp_mode": "down",
+      "tcp_ok": true,
+      "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.3049,
-      "rtt_ms": 400.76,
-      "failures": 2
+      "ema_up": 0.4787,
+      "rtt_ms": 365.18,
+      "failures": 0
     },
     {
       "slot": "cn-hl-ct",
@@ -3336,14 +3336,14 @@
       "port": 65499,
       "source": "taier",
       "resolved_ip": "112.100.107.226",
-      "tcp_ok": true,
-      "tcp_mode": "open",
+      "tcp_ok": false,
+      "tcp_mode": "down",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.4184,
+      "ema_up": 0.3138,
       "rtt_ms": 240.43,
-      "failures": 0
+      "failures": 1
     },
     {
       "slot": "cn-hl-ct",
@@ -3357,8 +3357,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9996,
-      "rtt_ms": 264.92,
+      "ema_up": 0.9997,
+      "rtt_ms": 265.4,
       "failures": 0
     },
     {
@@ -3374,7 +3374,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 242.85,
+      "rtt_ms": 245.8,
       "failures": 0
     },
     {
@@ -3438,7 +3438,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 237.58,
+      "rtt_ms": 242.16,
       "failures": 0
     },
     {
@@ -3454,7 +3454,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 227.96,
+      "rtt_ms": 235.11,
       "failures": 0
     },
     {
@@ -3470,7 +3470,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 227.37,
+      "rtt_ms": 232.25,
       "failures": 0
     },
     {
@@ -3486,7 +3486,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 230.31,
+      "rtt_ms": 236.87,
       "failures": 0
     },
     {
@@ -3550,7 +3550,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 220.57,
+      "rtt_ms": 222.94,
       "failures": 0
     },
     {
@@ -3566,7 +3566,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 223.26,
+      "rtt_ms": 228.0,
       "failures": 0
     },
     {
@@ -3582,7 +3582,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 222.42,
+      "rtt_ms": 226.33,
       "failures": 0
     },
     {
@@ -3598,7 +3598,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 218.63,
+      "rtt_ms": 224.03,
       "failures": 0
     },
     {
@@ -3646,7 +3646,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 223.96,
+      "rtt_ms": 225.14,
       "failures": 0
     },
     {
@@ -3662,7 +3662,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 217.13,
+      "rtt_ms": 221.16,
       "failures": 0
     },
     {
@@ -3678,7 +3678,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 225.03,
+      "rtt_ms": 229.2,
       "failures": 0
     },
     {
@@ -3742,7 +3742,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 203.89,
+      "rtt_ms": 210.22,
       "failures": 0
     },
     {
@@ -3758,7 +3758,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 204.79,
+      "rtt_ms": 209.95,
       "failures": 0
     },
     {
@@ -3774,7 +3774,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 196.39,
+      "rtt_ms": 202.13,
       "failures": 0
     },
     {
@@ -3790,7 +3790,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 201.51,
+      "rtt_ms": 209.9,
       "failures": 0
     },
     {
@@ -3838,7 +3838,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 196.58,
+      "rtt_ms": 201.75,
       "failures": 0
     },
     {
@@ -3854,7 +3854,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 204.56,
+      "rtt_ms": 207.75,
       "failures": 0
     },
     {
@@ -3870,7 +3870,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 192.26,
+      "rtt_ms": 194.23,
       "failures": 0
     },
     {
@@ -3886,7 +3886,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 199.52,
+      "rtt_ms": 199.83,
       "failures": 0
     },
     {
@@ -3927,7 +3927,7 @@
       "host": "jl-cm-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2409:8c18:700:300d:8000:0:b00:71",
+      "resolved_ip": "2409:8c18:700:301a:8000:0:b00:20",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -3949,8 +3949,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.998,
-      "rtt_ms": 246.89,
+      "ema_up": 0.9985,
+      "rtt_ms": 247.83,
       "failures": 0
     },
     {
@@ -3966,7 +3966,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 243.6,
+      "rtt_ms": 251.59,
       "failures": 0
     },
     {
@@ -3982,7 +3982,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 282.1,
+      "rtt_ms": 282.87,
       "failures": 0
     },
     {
@@ -3998,7 +3998,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 245.03,
+      "rtt_ms": 250.45,
       "failures": 0
     },
     {
@@ -4062,7 +4062,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 223.31,
+      "rtt_ms": 230.14,
       "failures": 0
     },
     {
@@ -4077,9 +4077,9 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.0922,
+      "ema_up": 0.0692,
       "rtt_ms": 233.56,
-      "failures": 4
+      "failures": 5
     },
     {
       "slot": "cn-jl-cu",
@@ -4094,7 +4094,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 227.68,
+      "rtt_ms": 229.59,
       "failures": 0
     },
     {
@@ -4110,7 +4110,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 221.97,
+      "rtt_ms": 227.96,
       "failures": 0
     },
     {
@@ -4174,7 +4174,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 167.74,
+      "rtt_ms": 169.42,
       "failures": 0
     },
     {
@@ -4190,7 +4190,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 172.79,
+      "rtt_ms": 174.74,
       "failures": 0
     },
     {
@@ -4206,7 +4206,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 169.14,
+      "rtt_ms": 172.14,
       "failures": 0
     },
     {
@@ -4215,14 +4215,14 @@
       "host": "js-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "36.155.213.76",
+      "resolved_ip": "36.155.201.108",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9859,
-      "rtt_ms": 167.94,
+      "ema_up": 0.9894,
+      "rtt_ms": 175.9,
       "failures": 0
     },
     {
@@ -4286,7 +4286,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 259.07,
+      "rtt_ms": 267.85,
       "failures": 0
     },
     {
@@ -4295,14 +4295,14 @@
       "host": "js-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "180.102.49.190",
+      "resolved_ip": "58.212.179.11",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9991,
-      "rtt_ms": 220.58,
+      "ema_up": 0.9993,
+      "rtt_ms": 220.72,
       "failures": 0
     },
     {
@@ -4350,7 +4350,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 198.19,
+      "rtt_ms": 205.82,
       "failures": 0
     },
     {
@@ -4359,14 +4359,14 @@
       "host": "js-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "112.86.231.205",
+      "resolved_ip": "112.80.130.226",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 198.38,
+      "rtt_ms": 206.64,
       "failures": 0
     },
     {
@@ -4414,7 +4414,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 190.05,
+      "rtt_ms": 194.37,
       "failures": 0
     },
     {
@@ -4430,7 +4430,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 183.61,
+      "rtt_ms": 187.3,
       "failures": 0
     },
     {
@@ -4446,7 +4446,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 181.88,
+      "rtt_ms": 185.9,
       "failures": 0
     },
     {
@@ -4462,7 +4462,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 182.95,
+      "rtt_ms": 186.9,
       "failures": 0
     },
     {
@@ -4525,8 +4525,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.994,
-      "rtt_ms": 217.86,
+      "ema_up": 0.9955,
+      "rtt_ms": 221.36,
       "failures": 0
     },
     {
@@ -4542,7 +4542,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 224.37,
+      "rtt_ms": 229.78,
       "failures": 0
     },
     {
@@ -4558,7 +4558,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 235.43,
+      "rtt_ms": 232.27,
       "failures": 0
     },
     {
@@ -4574,7 +4574,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 359.31,
+      "rtt_ms": 330.06,
       "failures": 0
     },
     {
@@ -4604,7 +4604,7 @@
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
-      "bgp_dom": null,
+      "bgp_dom": 4134,
       "ema_up": 1.0,
       "rtt_ms": null,
       "failures": 0
@@ -4638,7 +4638,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 200.16,
+      "rtt_ms": 204.94,
       "failures": 0
     },
     {
@@ -4654,7 +4654,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 200.07,
+      "rtt_ms": 205.75,
       "failures": 0
     },
     {
@@ -4670,7 +4670,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 191.53,
+      "rtt_ms": 198.8,
       "failures": 0
     },
     {
@@ -4686,7 +4686,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 196.97,
+      "rtt_ms": 202.52,
       "failures": 0
     },
     {
@@ -4749,8 +4749,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9997,
-      "rtt_ms": 194.45,
+      "ema_up": 0.9998,
+      "rtt_ms": 199.61,
       "failures": 0
     },
     {
@@ -4766,7 +4766,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 194.11,
+      "rtt_ms": 196.92,
       "failures": 0
     },
     {
@@ -4782,7 +4782,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 200.21,
+      "rtt_ms": 208.14,
       "failures": 0
     },
     {
@@ -4798,7 +4798,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 193.41,
+      "rtt_ms": 201.55,
       "failures": 0
     },
     {
@@ -4862,7 +4862,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 244.68,
+      "rtt_ms": 244.98,
       "failures": 0
     },
     {
@@ -4878,7 +4878,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 467.24,
+      "rtt_ms": 413.17,
       "failures": 0
     },
     {
@@ -4894,7 +4894,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 240.17,
+      "rtt_ms": 245.41,
       "failures": 0
     },
     {
@@ -4910,7 +4910,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 236.08,
+      "rtt_ms": 241.62,
       "failures": 0
     },
     {
@@ -4974,7 +4974,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 218.01,
+      "rtt_ms": 223.65,
       "failures": 0
     },
     {
@@ -4989,8 +4989,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.9554,
-      "rtt_ms": 218.45,
+      "ema_up": 0.9666,
+      "rtt_ms": 226.43,
       "failures": 0
     },
     {
@@ -5006,7 +5006,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 213.56,
+      "rtt_ms": 219.36,
       "failures": 0
     },
     {
@@ -5022,7 +5022,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 221.62,
+      "rtt_ms": 226.31,
       "failures": 0
     },
     {
@@ -5086,7 +5086,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 185.09,
+      "rtt_ms": 194.13,
       "failures": 0
     },
     {
@@ -5102,7 +5102,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 189.19,
+      "rtt_ms": 192.36,
       "failures": 0
     },
     {
@@ -5118,7 +5118,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 190.13,
+      "rtt_ms": 193.03,
       "failures": 0
     },
     {
@@ -5134,7 +5134,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 187.64,
+      "rtt_ms": 190.77,
       "failures": 0
     },
     {
@@ -5198,7 +5198,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 326.96,
+      "rtt_ms": 306.09,
       "failures": 0
     },
     {
@@ -5214,7 +5214,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 265.46,
+      "rtt_ms": 265.22,
       "failures": 0
     },
     {
@@ -5229,8 +5229,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9993,
-      "rtt_ms": 235.86,
+      "ema_up": 0.9995,
+      "rtt_ms": 241.38,
       "failures": 0
     },
     {
@@ -5246,7 +5246,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 231.83,
+      "rtt_ms": 234.38,
       "failures": 0
     },
     {
@@ -5310,7 +5310,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 223.45,
+      "rtt_ms": 230.45,
       "failures": 0
     },
     {
@@ -5326,7 +5326,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 218.5,
+      "rtt_ms": 224.52,
       "failures": 0
     },
     {
@@ -5341,8 +5341,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.998,
-      "rtt_ms": 213.73,
+      "ema_up": 0.9985,
+      "rtt_ms": 218.96,
       "failures": 0
     },
     {
@@ -5358,7 +5358,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 212.92,
+      "rtt_ms": 219.25,
       "failures": 0
     },
     {
@@ -5422,7 +5422,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 197.77,
+      "rtt_ms": 200.92,
       "failures": 0
     },
     {
@@ -5438,7 +5438,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 194.41,
+      "rtt_ms": 195.88,
       "failures": 0
     },
     {
@@ -5486,7 +5486,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 285.41,
+      "rtt_ms": 286.72,
       "failures": 0
     },
     {
@@ -5502,7 +5502,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 236.44,
+      "rtt_ms": 237.14,
       "failures": 0
     },
     {
@@ -5550,7 +5550,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 212.51,
+      "rtt_ms": 218.69,
       "failures": 0
     },
     {
@@ -5566,7 +5566,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 212.78,
+      "rtt_ms": 220.81,
       "failures": 0
     },
     {
@@ -5614,7 +5614,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 198.31,
+      "rtt_ms": 200.9,
       "failures": 0
     },
     {
@@ -5630,7 +5630,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 199.24,
+      "rtt_ms": 207.48,
       "failures": 0
     },
     {
@@ -5646,7 +5646,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 206.66,
+      "rtt_ms": 211.12,
       "failures": 0
     },
     {
@@ -5662,7 +5662,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 196.21,
+      "rtt_ms": 199.99,
       "failures": 0
     },
     {
@@ -5710,7 +5710,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 453.24,
+      "rtt_ms": 407.2,
       "failures": 0
     },
     {
@@ -5725,8 +5725,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.998,
-      "rtt_ms": 453.99,
+      "ema_up": 0.9985,
+      "rtt_ms": 404.74,
       "failures": 0
     },
     {
@@ -5742,7 +5742,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 325.26,
+      "rtt_ms": 306.14,
       "failures": 0
     },
     {
@@ -5757,8 +5757,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9995,
-      "rtt_ms": 249.61,
+      "ema_up": 0.9996,
+      "rtt_ms": 253.51,
       "failures": 0
     },
     {
@@ -5788,7 +5788,7 @@
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
-      "bgp_dom": null,
+      "bgp_dom": 4134,
       "ema_up": 1.0,
       "rtt_ms": null,
       "failures": 0
@@ -5822,7 +5822,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 226.4,
+      "rtt_ms": 232.78,
       "failures": 0
     },
     {
@@ -5838,7 +5838,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 216.82,
+      "rtt_ms": 225.2,
       "failures": 0
     },
     {
@@ -5854,7 +5854,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 217.54,
+      "rtt_ms": 223.03,
       "failures": 0
     },
     {
@@ -5870,7 +5870,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 219.5,
+      "rtt_ms": 224.97,
       "failures": 0
     },
     {
@@ -5884,7 +5884,7 @@
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
-      "bgp_dom": null,
+      "bgp_dom": 4837,
       "ema_up": 1.0,
       "rtt_ms": null,
       "failures": 0
@@ -5900,7 +5900,7 @@
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
-      "bgp_dom": null,
+      "bgp_dom": 4837,
       "ema_up": 1.0,
       "rtt_ms": null,
       "failures": 0
@@ -5934,7 +5934,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 196.49,
+      "rtt_ms": 202.28,
       "failures": 0
     },
     {
@@ -5950,7 +5950,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 200.36,
+      "rtt_ms": 203.08,
       "failures": 0
     },
     {
@@ -5998,7 +5998,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 312.05,
+      "rtt_ms": 295.8,
       "failures": 0
     },
     {
@@ -6014,7 +6014,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 279.29,
+      "rtt_ms": 285.99,
       "failures": 0
     },
     {
@@ -6029,8 +6029,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9995,
-      "rtt_ms": 496.63,
+      "ema_up": 0.9996,
+      "rtt_ms": 432.79,
       "failures": 0
     },
     {
@@ -6078,7 +6078,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 210.07,
+      "rtt_ms": 215.3,
       "failures": 0
     },
     {
@@ -6093,8 +6093,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.9991,
-      "rtt_ms": 278.95,
+      "ema_up": 0.9993,
+      "rtt_ms": 270.94,
       "failures": 0
     },
     {
@@ -6142,7 +6142,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 178.62,
+      "rtt_ms": 181.41,
       "failures": 0
     },
     {
@@ -6158,7 +6158,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 176.41,
+      "rtt_ms": 179.94,
       "failures": 0
     },
     {
@@ -6174,7 +6174,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 174.7,
+      "rtt_ms": 177.28,
       "failures": 0
     },
     {
@@ -6183,14 +6183,14 @@
       "host": "sd-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "120.221.173.226",
+      "resolved_ip": "120.221.173.237",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 188.26,
+      "rtt_ms": 193.44,
       "failures": 0
     },
     {
@@ -6254,7 +6254,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 232.34,
+      "rtt_ms": 230.46,
       "failures": 0
     },
     {
@@ -6270,7 +6270,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 424.88,
+      "rtt_ms": 380.06,
       "failures": 0
     },
     {
@@ -6285,9 +6285,9 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.3985,
+      "ema_up": 0.2989,
       "rtt_ms": 283.5,
-      "failures": 1
+      "failures": 2
     },
     {
       "slot": "cn-sd-ct",
@@ -6295,14 +6295,14 @@
       "host": "sd-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "140.249.80.197",
+      "resolved_ip": "140.249.80.214",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9208,
-      "rtt_ms": 377.18,
+      "ema_up": 0.9406,
+      "rtt_ms": 599.32,
       "failures": 0
     },
     {
@@ -6350,7 +6350,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 203.94,
+      "rtt_ms": 210.24,
       "failures": 0
     },
     {
@@ -6366,7 +6366,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 199.37,
+      "rtt_ms": 204.75,
       "failures": 0
     },
     {
@@ -6382,7 +6382,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 202.39,
+      "rtt_ms": 209.04,
       "failures": 0
     },
     {
@@ -6391,14 +6391,14 @@
       "host": "sd-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "61.179.131.67",
+      "resolved_ip": "61.179.132.188",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
-      "ema_up": 0.9851,
-      "rtt_ms": 468.43,
+      "ema_up": 0.9888,
+      "rtt_ms": 408.43,
       "failures": 0
     },
     {
@@ -6462,7 +6462,7 @@
       "bgp_ok": false,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 164.69,
+      "rtt_ms": 168.94,
       "failures": 0
     },
     {
@@ -6478,7 +6478,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 194.74,
+      "rtt_ms": 193.45,
       "failures": 0
     },
     {
@@ -6503,14 +6503,14 @@
       "host": "sh-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "117.185.117.117",
+      "resolved_ip": "117.185.117.109",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 258.67,
+      "rtt_ms": 236.44,
       "failures": 0
     },
     {
@@ -6558,7 +6558,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 162.86,
+      "rtt_ms": 167.03,
       "failures": 0
     },
     {
@@ -6574,7 +6574,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 168.82,
+      "rtt_ms": 173.46,
       "failures": 0
     },
     {
@@ -6606,7 +6606,7 @@
       "bgp_ok": true,
       "bgp_dom": 4809,
       "ema_up": 0.9999,
-      "rtt_ms": 366.02,
+      "rtt_ms": 334.89,
       "failures": 0
     },
     {
@@ -6622,7 +6622,7 @@
       "bgp_ok": true,
       "bgp_dom": 4809,
       "ema_up": 0.9999,
-      "rtt_ms": 469.03,
+      "rtt_ms": 413.94,
       "failures": 0
     },
     {
@@ -6638,7 +6638,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 206.03,
+      "rtt_ms": 207.18,
       "failures": 0
     },
     {
@@ -6653,8 +6653,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9983,
-      "rtt_ms": 252.8,
+      "ema_up": 0.9987,
+      "rtt_ms": 242.27,
       "failures": 0
     },
     {
@@ -6670,7 +6670,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 230.57,
+      "rtt_ms": 230.1,
       "failures": 0
     },
     {
@@ -6686,7 +6686,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 228.42,
+      "rtt_ms": 224.26,
       "failures": 0
     },
     {
@@ -6734,7 +6734,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 200.64,
+      "rtt_ms": 208.22,
       "failures": 0
     },
     {
@@ -6750,7 +6750,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 189.78,
+      "rtt_ms": 197.74,
       "failures": 0
     },
     {
@@ -6759,14 +6759,14 @@
       "host": "sh-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "58.246.163.108",
+      "resolved_ip": "112.64.235.107",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 476.57,
+      "rtt_ms": 412.68,
       "failures": 0
     },
     {
@@ -6814,7 +6814,7 @@
       "bgp_ok": true,
       "bgp_dom": 9929,
       "ema_up": 0.9999,
-      "rtt_ms": 204.72,
+      "rtt_ms": 206.42,
       "failures": 0
     },
     {
@@ -6830,7 +6830,7 @@
       "bgp_ok": true,
       "bgp_dom": 9929,
       "ema_up": 0.9999,
-      "rtt_ms": 201.64,
+      "rtt_ms": 203.95,
       "failures": 0
     },
     {
@@ -6862,7 +6862,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 190.28,
+      "rtt_ms": 197.64,
       "failures": 0
     },
     {
@@ -6878,7 +6878,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 198.49,
+      "rtt_ms": 201.06,
       "failures": 0
     },
     {
@@ -6926,7 +6926,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 284.36,
+      "rtt_ms": 292.92,
       "failures": 0
     },
     {
@@ -6942,7 +6942,7 @@
       "bgp_ok": false,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 247.82,
+      "rtt_ms": 245.43,
       "failures": 0
     },
     {
@@ -6990,7 +6990,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 208.63,
+      "rtt_ms": 213.52,
       "failures": 0
     },
     {
@@ -7006,7 +7006,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 207.71,
+      "rtt_ms": 213.19,
       "failures": 0
     },
     {
@@ -7031,7 +7031,7 @@
       "host": "sn-cu-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2408:874f:a000:1:8000:0:b00:90",
+      "resolved_ip": "2408:8001:c01d:7:8000:0:b00:35",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -7054,7 +7054,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 187.89,
+      "rtt_ms": 191.51,
       "failures": 0
     },
     {
@@ -7070,7 +7070,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 196.56,
+      "rtt_ms": 199.5,
       "failures": 0
     },
     {
@@ -7118,7 +7118,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 284.54,
+      "rtt_ms": 292.49,
       "failures": 0
     },
     {
@@ -7127,14 +7127,14 @@
       "host": "sx-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "113.24.210.59",
+      "resolved_ip": "113.24.210.58",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9988,
-      "rtt_ms": 630.21,
+      "ema_up": 0.9991,
+      "rtt_ms": 592.88,
       "failures": 0
     },
     {
@@ -7182,7 +7182,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 208.62,
+      "rtt_ms": 213.19,
       "failures": 0
     },
     {
@@ -7191,14 +7191,14 @@
       "host": "sx-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "121.30.176.154",
+      "resolved_ip": "121.30.176.170",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.9985,
-      "rtt_ms": 1093.52,
+      "ema_up": 0.9989,
+      "rtt_ms": 1129.62,
       "failures": 0
     },
     {
@@ -7246,7 +7246,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 172.19,
+      "rtt_ms": 176.25,
       "failures": 0
     },
     {
@@ -7261,8 +7261,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9996,
-      "rtt_ms": 182.69,
+      "ema_up": 0.9997,
+      "rtt_ms": 184.27,
       "failures": 0
     },
     {
@@ -7310,7 +7310,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 223.17,
+      "rtt_ms": 230.16,
       "failures": 0
     },
     {
@@ -7325,8 +7325,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.8543,
-      "rtt_ms": 230.45,
+      "ema_up": 0.8907,
+      "rtt_ms": 236.65,
       "failures": 0
     },
     {
@@ -7374,7 +7374,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 203.42,
+      "rtt_ms": 211.81,
       "failures": 0
     },
     {
@@ -7390,7 +7390,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 205.72,
+      "rtt_ms": 212.7,
       "failures": 0
     },
     {
@@ -7438,7 +7438,7 @@
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 216.02,
+      "rtt_ms": 219.51,
       "failures": 0
     },
     {
@@ -7454,7 +7454,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 211.56,
+      "rtt_ms": 215.57,
       "failures": 0
     },
     {
@@ -7502,7 +7502,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 308.12,
+      "rtt_ms": 318.99,
       "failures": 0
     },
     {
@@ -7518,7 +7518,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 428.38,
+      "rtt_ms": 380.62,
       "failures": 0
     },
     {
@@ -7566,7 +7566,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 236.87,
+      "rtt_ms": 241.13,
       "failures": 0
     },
     {
@@ -7582,7 +7582,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 240.62,
+      "rtt_ms": 247.39,
       "failures": 0
     },
     {
@@ -7630,7 +7630,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 225.1,
+      "rtt_ms": 228.89,
       "failures": 0
     },
     {
@@ -7646,7 +7646,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 243.4,
+      "rtt_ms": 245.96,
       "failures": 0
     },
     {
@@ -7662,7 +7662,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 222.62,
+      "rtt_ms": 229.28,
       "failures": 0
     },
     {
@@ -7678,7 +7678,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 225.63,
+      "rtt_ms": 229.37,
       "failures": 0
     },
     {
@@ -7741,8 +7741,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.8124,
-      "rtt_ms": 293.06,
+      "ema_up": 0.8593,
+      "rtt_ms": 290.62,
       "failures": 0
     },
     {
@@ -7758,7 +7758,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 259.46,
+      "rtt_ms": 261.25,
       "failures": 0
     },
     {
@@ -7774,7 +7774,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 281.42,
+      "rtt_ms": 283.2,
       "failures": 0
     },
     {
@@ -7789,8 +7789,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9666,
-      "rtt_ms": 263.01,
+      "ema_up": 0.9749,
+      "rtt_ms": 267.56,
       "failures": 0
     },
     {
@@ -7854,7 +7854,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 238.28,
+      "rtt_ms": 241.58,
       "failures": 0
     },
     {
@@ -7870,7 +7870,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 250.04,
+      "rtt_ms": 255.51,
       "failures": 0
     },
     {
@@ -7886,7 +7886,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 241.59,
+      "rtt_ms": 248.87,
       "failures": 0
     },
     {
@@ -7902,7 +7902,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 237.26,
+      "rtt_ms": 242.69,
       "failures": 0
     },
     {
@@ -7965,8 +7965,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9749,
-      "rtt_ms": 237.95,
+      "ema_up": 0.9812,
+      "rtt_ms": 241.66,
       "failures": 0
     },
     {
@@ -7981,8 +7981,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9749,
-      "rtt_ms": 241.45,
+      "ema_up": 0.9812,
+      "rtt_ms": 243.69,
       "failures": 0
     },
     {
@@ -7997,8 +7997,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9749,
-      "rtt_ms": 234.42,
+      "ema_up": 0.9812,
+      "rtt_ms": 238.69,
       "failures": 0
     },
     {
@@ -8007,14 +8007,14 @@
       "host": "yn-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "39.130.183.173",
+      "resolved_ip": "218.202.0.254",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 236.24,
+      "rtt_ms": 240.91,
       "failures": 0
     },
     {
@@ -8078,7 +8078,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 233.75,
+      "rtt_ms": 236.37,
       "failures": 0
     },
     {
@@ -8094,7 +8094,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 263.85,
+      "rtt_ms": 258.72,
       "failures": 0
     },
     {
@@ -8109,8 +8109,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.994,
-      "rtt_ms": 222.71,
+      "ema_up": 0.9955,
+      "rtt_ms": 228.34,
       "failures": 0
     },
     {
@@ -8125,8 +8125,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9995,
-      "rtt_ms": 225.05,
+      "ema_up": 0.9996,
+      "rtt_ms": 227.44,
       "failures": 0
     },
     {
@@ -8190,7 +8190,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 222.06,
+      "rtt_ms": 226.83,
       "failures": 0
     },
     {
@@ -8206,7 +8206,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 223.63,
+      "rtt_ms": 227.6,
       "failures": 0
     },
     {
@@ -8222,7 +8222,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 212.57,
+      "rtt_ms": 217.12,
       "failures": 0
     },
     {
@@ -8238,7 +8238,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 212.37,
+      "rtt_ms": 217.8,
       "failures": 0
     },
     {
@@ -8302,7 +8302,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 171.82,
+      "rtt_ms": 173.01,
       "failures": 0
     },
     {
@@ -8317,8 +8317,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9996,
-      "rtt_ms": 181.46,
+      "ema_up": 0.9997,
+      "rtt_ms": 179.68,
       "failures": 0
     },
     {
@@ -8334,7 +8334,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 190.5,
+      "rtt_ms": 203.45,
       "failures": 0
     },
     {
@@ -8350,7 +8350,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 157.67,
+      "rtt_ms": 160.46,
       "failures": 0
     },
     {
@@ -8414,7 +8414,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 209.25,
+      "rtt_ms": 211.3,
       "failures": 0
     },
     {
@@ -8430,7 +8430,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 300.14,
+      "rtt_ms": 278.44,
       "failures": 0
     },
     {
@@ -8446,7 +8446,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 211.04,
+      "rtt_ms": 215.8,
       "failures": 0
     },
     {
@@ -8461,8 +8461,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.8124,
-      "rtt_ms": 214.24,
+      "ema_up": 0.8593,
+      "rtt_ms": 214.75,
       "failures": 0
     },
     {
@@ -8526,7 +8526,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 202.13,
+      "rtt_ms": 207.04,
       "failures": 0
     },
     {
@@ -8542,7 +8542,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 199.4,
+      "rtt_ms": 205.76,
       "failures": 0
     },
     {
@@ -8558,7 +8558,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 199.98,
+      "rtt_ms": 205.98,
       "failures": 0
     },
     {
@@ -8574,7 +8574,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 198.64,
+      "rtt_ms": 204.04,
       "failures": 0
     },
     {
@@ -8631,14 +8631,14 @@
       "host": "au-mel-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.236.62.53",
+      "resolved_ip": "172.236.45.214",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 176.74,
+      "rtt_ms": 178.9,
       "failures": 0
     },
     {
@@ -8647,14 +8647,14 @@
       "host": "s3.ap-southeast-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.169.140",
+      "resolved_ip": "3.5.165.10",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 162.34,
+      "rtt_ms": 165.65,
       "failures": 0
     },
     {
@@ -8670,7 +8670,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 163.8,
+      "rtt_ms": 167.68,
       "failures": 0
     },
     {
@@ -8679,7 +8679,7 @@
       "host": "s3.dualstack.ap-southeast-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:c000:c0::305:a991",
+      "resolved_ip": "2406:da60:c000:c0::305:a9f9",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -8711,14 +8711,14 @@
       "host": "br-gru-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.237.48.194",
+      "resolved_ip": "172.237.48.146",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 155.34,
+      "rtt_ms": 153.79,
       "failures": 0
     },
     {
@@ -8727,14 +8727,14 @@
       "host": "s3.sa-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.233.40",
+      "resolved_ip": "3.5.234.173",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 162.2,
+      "rtt_ms": 160.67,
       "failures": 0
     },
     {
@@ -8750,7 +8750,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 155.33,
+      "rtt_ms": 154.07,
       "failures": 0
     },
     {
@@ -8759,7 +8759,7 @@
       "host": "s3.dualstack.sa-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:1f60:e000:80::305:e8b0",
+      "resolved_ip": "2600:1f60:e000:40::305:e94e",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -8798,7 +8798,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 134.45,
+      "rtt_ms": 130.47,
       "failures": 0
     },
     {
@@ -8814,7 +8814,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 137.61,
+      "rtt_ms": 133.38,
       "failures": 0
     },
     {
@@ -8823,14 +8823,14 @@
       "host": "s3.eu-central-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.135.208",
+      "resolved_ip": "52.219.171.85",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 134.26,
+      "rtt_ms": 130.27,
       "failures": 0
     },
     {
@@ -8871,14 +8871,14 @@
       "host": "gb-lon-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.237.102.224",
+      "resolved_ip": "172.237.102.144",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 122.63,
+      "rtt_ms": 121.86,
       "failures": 0
     },
     {
@@ -8894,7 +8894,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 123.59,
+      "rtt_ms": 119.34,
       "failures": 0
     },
     {
@@ -8903,14 +8903,14 @@
       "host": "s3.eu-west-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "52.95.150.173",
+      "resolved_ip": "3.5.246.74",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 120.54,
+      "rtt_ms": 118.6,
       "failures": 0
     },
     {
@@ -8935,7 +8935,7 @@
       "host": "s3.dualstack.eu-west-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2a05:d030:c000:80::305:f4fa",
+      "resolved_ip": "2a05:d030:c000:40::305:f5bd",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -8958,7 +8958,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 173.94,
+      "rtt_ms": 179.59,
       "failures": 0
     },
     {
@@ -8974,7 +8974,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 163.98,
+      "rtt_ms": 167.95,
       "failures": 0
     },
     {
@@ -8983,14 +8983,14 @@
       "host": "s3.ap-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.215.126",
+      "resolved_ip": "3.5.215.125",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 166.29,
+      "rtt_ms": 169.87,
       "failures": 0
     },
     {
@@ -8999,7 +8999,7 @@
       "host": "s3.dualstack.ap-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:e000:c0::305:d72f",
+      "resolved_ip": "2406:da60:e000:c0::305:d77e",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9022,7 +9022,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 222.2,
+      "rtt_ms": 223.49,
       "failures": 0
     },
     {
@@ -9038,7 +9038,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 216.89,
+      "rtt_ms": 222.07,
       "failures": 0
     },
     {
@@ -9047,14 +9047,14 @@
       "host": "s3.ap-south-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.209.122",
+      "resolved_ip": "3.5.211.151",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 230.42,
+      "rtt_ms": 233.89,
       "failures": 0
     },
     {
@@ -9079,7 +9079,7 @@
       "host": "s3.dualstack.ap-south-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:a000:40::305:d2d0",
+      "resolved_ip": "2406:da60:a000:80::305:d1fb",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9095,14 +9095,14 @@
       "host": "jp-osa-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.233.72.144",
+      "resolved_ip": "172.233.66.47",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 126.18,
+      "rtt_ms": 129.97,
       "failures": 0
     },
     {
@@ -9111,14 +9111,14 @@
       "host": "s3.ap-northeast-3.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.241.166",
+      "resolved_ip": "3.5.240.165",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 125.98,
+      "rtt_ms": 130.54,
       "failures": 0
     },
     {
@@ -9127,7 +9127,7 @@
       "host": "jp-osa-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2400:8905::f03c:95ff:feae:8c00",
+      "resolved_ip": "2400:8905::f03c:95ff:fe25:c32b",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9143,7 +9143,7 @@
       "host": "s3.dualstack.ap-northeast-3.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:6000:c0::305:f2a2",
+      "resolved_ip": "2406:da60:6000:40::305:f1f1",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9166,7 +9166,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 119.46,
+      "rtt_ms": 122.88,
       "failures": 0
     },
     {
@@ -9182,7 +9182,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 121.32,
+      "rtt_ms": 124.98,
       "failures": 0
     },
     {
@@ -9191,14 +9191,14 @@
       "host": "s3.ap-northeast-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.155.60",
+      "resolved_ip": "16.15.56.11",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 119.62,
+      "rtt_ms": 124.23,
       "failures": 0
     },
     {
@@ -9223,7 +9223,7 @@
       "host": "s3.dualstack.ap-northeast-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da61:400c::100f:3a11",
+      "resolved_ip": "2406:da60:4000:c0::305:9d0e",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9246,7 +9246,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 142.61,
+      "rtt_ms": 148.15,
       "failures": 0
     },
     {
@@ -9255,14 +9255,14 @@
       "host": "s3.ap-northeast-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.187.16",
+      "resolved_ip": "3.5.187.1",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 147.16,
+      "rtt_ms": 150.29,
       "failures": 0
     },
     {
@@ -9278,7 +9278,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 144.19,
+      "rtt_ms": 147.03,
       "failures": 0
     },
     {
@@ -9287,7 +9287,7 @@
       "host": "s3.dualstack.ap-northeast-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:2000:c0::305:bc9e",
+      "resolved_ip": "2406:da60:2000:c0::305:bc7a",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9326,7 +9326,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 126.88,
+      "rtt_ms": 123.08,
       "failures": 0
     },
     {
@@ -9335,14 +9335,14 @@
       "host": "nl-ams-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.235.167.142",
+      "resolved_ip": "172.235.167.228",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 125.6,
+      "rtt_ms": 124.71,
       "failures": 0
     },
     {
@@ -9351,14 +9351,14 @@
       "host": "s3.nl-ams.scw.cloud",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "51.158.211.1",
+      "resolved_ip": "51.158.211.0",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 128.63,
+      "rtt_ms": 123.14,
       "failures": 0
     },
     {
@@ -9383,7 +9383,7 @@
       "host": "nl-ams-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:3c0e::2000:dfff:feba:5ab5",
+      "resolved_ip": "2600:3c0e::2000:fbff:fe5b:612a",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9399,14 +9399,14 @@
       "host": "s3.ap-southeast-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "52.219.132.30",
+      "resolved_ip": "52.219.132.178",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 186.52,
+      "rtt_ms": 190.92,
       "failures": 0
     },
     {
@@ -9422,7 +9422,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 184.67,
+      "rtt_ms": 188.94,
       "failures": 0
     },
     {
@@ -9438,7 +9438,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 184.63,
+      "rtt_ms": 187.5,
       "failures": 0
     },
     {
@@ -9479,14 +9479,14 @@
       "host": "ec2.ap-east-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "43.213.168.148",
+      "resolved_ip": "43.213.169.148",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 149.46,
+      "rtt_ms": 153.14,
       "failures": 0
     },
     {
@@ -9502,7 +9502,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 160.48,
+      "rtt_ms": 161.49,
       "failures": 0
     },
     {
@@ -9511,14 +9511,14 @@
       "host": "s3.ap-east-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.198.202",
+      "resolved_ip": "16.12.80.21",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 149.62,
+      "rtt_ms": 153.36,
       "failures": 0
     },
     {
@@ -9566,7 +9566,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 43.46,
+      "rtt_ms": 39.78,
       "failures": 0
     },
     {
@@ -9575,14 +9575,14 @@
       "host": "s3.us-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "52.217.94.118",
+      "resolved_ip": "16.182.99.56",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 47.13,
+      "rtt_ms": 42.82,
       "failures": 0
     },
     {
@@ -9591,14 +9591,14 @@
       "host": "us-iad-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "139.144.202.194",
+      "resolved_ip": "172.234.130.219",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 45.23,
+      "rtt_ms": 43.84,
       "failures": 0
     },
     {
@@ -9623,7 +9623,7 @@
       "host": "s3.dualstack.us-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:1f60:8060::100f:b726",
+      "resolved_ip": "2600:1f60:8060:1::100f:fd86",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9646,7 +9646,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 30.99,
+      "rtt_ms": 35.58,
       "failures": 0
     },
     {
@@ -9662,7 +9662,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 29.69,
+      "rtt_ms": 32.45,
       "failures": 0
     },
     {
@@ -9671,14 +9671,14 @@
       "host": "us-lax-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.236.244.177",
+      "resolved_ip": "172.233.154.81",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 32.51,
+      "rtt_ms": 35.4,
       "failures": 0
     },
     {
@@ -9703,7 +9703,7 @@
       "host": "us-lax-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2a01:7e03::f03c:95ff:fe56:f62a",
+      "resolved_ip": "2a01:7e03::f03c:95ff:fe56:f626",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9726,7 +9726,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 47.47,
+      "rtt_ms": 43.33,
       "failures": 0
     },
     {
@@ -9735,14 +9735,14 @@
       "host": "us-east-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.104.215.163",
+      "resolved_ip": "50.116.58.246",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 46.43,
+      "rtt_ms": 41.62,
       "failures": 0
     },
     {
@@ -9767,7 +9767,7 @@
       "host": "us-east-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:3c03::f03c:95ff:fe80:c10e",
+      "resolved_ip": "2600:3c03::f03c:95ff:fe41:24ab",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9783,14 +9783,14 @@
       "host": "s3.us-west-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "16.15.32.86",
+      "resolved_ip": "16.12.97.64",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 36.77,
+      "rtt_ms": 40.48,
       "failures": 0
     },
     {
@@ -9799,14 +9799,14 @@
       "host": "us-sea-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.238.39.197",
+      "resolved_ip": "172.238.50.86",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 33.9,
+      "rtt_ms": 37.63,
       "failures": 0
     },
     {
@@ -9822,7 +9822,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 30.11,
+      "rtt_ms": 33.55,
       "failures": 0
     },
     {
@@ -9831,7 +9831,7 @@
       "host": "s3.dualstack.us-west-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:1f61:40c2::100f:2a69",
+      "resolved_ip": "2600:1f61:4043::100f:279c",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9870,7 +9870,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 29.63,
+      "rtt_ms": 32.39,
       "failures": 0
     },
     {
@@ -9879,14 +9879,14 @@
       "host": "s3.us-west-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "52.219.217.16",
+      "resolved_ip": "16.15.0.136",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 30.66,
+      "rtt_ms": 32.26,
       "failures": 0
     },
     {
@@ -9902,7 +9902,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 39.29,
+      "rtt_ms": 47.1,
       "failures": 0
     },
     {
@@ -9911,7 +9911,7 @@
       "host": "s3.dualstack.us-west-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:1f60:c000:80::100f:a6",
+      "resolved_ip": "2600:1f60:c000:c0::100f:4f8",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9958,14 +9958,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052669
+      "checked_at": 1798157997
     },
     "1.62.182.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052673
+      "checked_at": 1798157996
     },
     "1.71.188.0": {
       "origins": [
@@ -10007,14 +10007,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1797985949
+      "checked_at": 1798158005
     },
     "103.251.161.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1797985950
+      "checked_at": 1798158005
     },
     "104.156.230.0": {
       "origins": [
@@ -10126,21 +10126,21 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052674
+      "checked_at": 1798157998
     },
     "110.52.92.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052676
+      "checked_at": 1798157998
     },
     "110.53.162.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052691
+      "checked_at": 1798157998
     },
     "111.11.132.0": {
       "origins": [
@@ -10210,7 +10210,7 @@
         134810
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052681
+      "checked_at": 1798157999
     },
     "111.26.225.0": {
       "origins": [
@@ -10274,7 +10274,7 @@
         132525
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052667
+      "checked_at": 1798157995
     },
     "111.44.158.0": {
       "origins": [
@@ -10325,33 +10325,33 @@
       "dom_cn": 9808,
       "checked_at": 1798112172
     },
-    "111.62.113.0": {
+    "111.63.63.0": {
       "origins": [
         24547
       ],
       "dom_cn": 9808,
-      "checked_at": 1798138213
+      "checked_at": 1798157995
     },
     "111.74.181.0": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052705
+      "checked_at": 1798158002
     },
     "111.75.52.0": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052710
+      "checked_at": 1798158002
     },
     "111.8.9.0": {
       "origins": [
         56047
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052676
+      "checked_at": 1798157996
     },
     "112.100.10.0": {
       "origins": [
@@ -10407,7 +10407,7 @@
         56046
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052702
+      "checked_at": 1798158000
     },
     "112.253.25.0": {
       "origins": [
@@ -10435,7 +10435,7 @@
         56046
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052694
+      "checked_at": 1798158000
     },
     "112.48.186.0": {
       "origins": [
@@ -10463,14 +10463,14 @@
         56044
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052708
+      "checked_at": 1798158004
     },
-    "112.86.231.0": {
+    "112.80.130.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798138227
+      "checked_at": 1798158001
     },
     "112.90.72.0": {
       "origins": [
@@ -10512,7 +10512,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052705
+      "checked_at": 1798158003
     },
     "113.200.71.0": {
       "origins": [
@@ -10582,21 +10582,21 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1797985945
+      "checked_at": 1798158005
     },
     "116.139.47.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1797939802
+      "checked_at": 1798158004
     },
     "116.153.32.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052706
+      "checked_at": 1798158003
     },
     "116.172.153.0": {
       "origins": [
@@ -10617,7 +10617,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052664
+      "checked_at": 1798157994
     },
     "116.6.125.0": {
       "origins": [
@@ -10673,14 +10673,14 @@
         56045
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052702
+      "checked_at": 1798158002
     },
     "117.169.96.0": {
       "origins": [
         56045
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052699
+      "checked_at": 1798158002
     },
     "117.180.217.0": {
       "origins": [
@@ -10708,7 +10708,7 @@
         139201
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052711
+      "checked_at": 1798158003
     },
     "117.66.191.0": {
       "origins": [
@@ -10717,12 +10717,12 @@
       "dom_cn": 4134,
       "checked_at": 1798072060
     },
-    "117.68.18.0": {
+    "117.68.20.0": {
       "origins": [
         140083
       ],
       "dom_cn": 4837,
-      "checked_at": 1798138221
+      "checked_at": 1798157994
     },
     "117.8.227.0": {
       "origins": [
@@ -10757,7 +10757,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052707
+      "checked_at": 1798158003
     },
     "118.213.155.0": {
       "origins": [
@@ -10799,14 +10799,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052695
+      "checked_at": 1798158000
     },
     "119.55.112.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052692
+      "checked_at": 1798158000
     },
     "119.6.195.0": {
       "origins": [
@@ -10869,7 +10869,7 @@
         56045
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052707
+      "checked_at": 1798158002
     },
     "120.204.34.0": {
       "origins": [
@@ -10934,12 +10934,19 @@
       "dom_cn": 4134,
       "checked_at": 1798112170
     },
+    "122.13.24.0": {
+      "origins": [
+        136958
+      ],
+      "dom_cn": 4837,
+      "checked_at": 1798157994
+    },
     "122.156.191.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052672
+      "checked_at": 1798157997
     },
     "122.224.131.0": {
       "origins": [
@@ -10967,7 +10974,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052686
+      "checked_at": 1798157999
     },
     "123.178.113.0": {
       "origins": [
@@ -10995,7 +11002,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052714
+      "checked_at": 1798158004
     },
     "123.7.207.0": {
       "origins": [
@@ -11065,7 +11072,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052697
+      "checked_at": 1798158001
     },
     "14.22.119.0": {
       "origins": [
@@ -11142,7 +11149,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052707
+      "checked_at": 1798158003
     },
     "171.43.197.0": {
       "origins": [
@@ -11170,14 +11177,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052682
-    },
-    "180.102.49.0": {
-      "origins": [
-        134756
-      ],
-      "dom_cn": 4134,
-      "checked_at": 1798138218
+      "checked_at": 1798157999
     },
     "182.120.191.0": {
       "origins": [
@@ -11247,14 +11247,14 @@
         56046
       ],
       "dom_cn": 58807,
-      "checked_at": 1798052695
+      "checked_at": 1798158000
     },
     "183.216.16.0": {
       "origins": [
         56045
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052700
+      "checked_at": 1798158002
     },
     "183.224.177.0": {
       "origins": [
@@ -11338,7 +11338,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052687
+      "checked_at": 1798157998
     },
     "210.13.66.0": {
       "origins": [
@@ -11387,7 +11387,7 @@
         56044
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052708
+      "checked_at": 1798158004
     },
     "211.138.62.0": {
       "origins": [
@@ -11422,7 +11422,7 @@
         56044
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052712
+      "checked_at": 1798158004
     },
     "211.142.193.0": {
       "origins": [
@@ -11457,7 +11457,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052697
+      "checked_at": 1798158001
     },
     "218.200.36.0": {
       "origins": [
@@ -11520,14 +11520,14 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052672
+      "checked_at": 1798157997
     },
     "218.76.140.0": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052679
+      "checked_at": 1798157997
     },
     "219.141.150.0": {
       "origins": [
@@ -11569,14 +11569,14 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052710
+      "checked_at": 1798158004
     },
     "219.150.21.0": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052683
+      "checked_at": 1798157999
     },
     "219.150.86.0": {
       "origins": [
@@ -11646,14 +11646,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052669
+      "checked_at": 1798157996
     },
     "221.207.62.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1797985951
+      "checked_at": 1798158005
     },
     "221.213.40.0": {
       "origins": [
@@ -11695,7 +11695,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052695
+      "checked_at": 1798158000
     },
     "222.175.118.0": {
       "origins": [
@@ -11723,7 +11723,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052675
+      "checked_at": 1798157997
     },
     "222.75.162.0": {
       "origins": [
@@ -11884,7 +11884,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052686
+      "checked_at": 1798157999
     },
     "2408:8001:7030::": {
       "origins": [
@@ -11898,7 +11898,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052664
+      "checked_at": 1798157998
+    },
+    "2408:8001:d002::": {
+      "origins": [
+        4837
+      ],
+      "dom_cn": 4837,
+      "checked_at": 1798158005
     },
     "2408:80f0:4100::": {
       "origins": [
@@ -11954,7 +11961,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052698
+      "checked_at": 1798158001
     },
     "2408:8656:a58::": {
       "origins": [
@@ -11983,6 +11990,13 @@
       ],
       "dom_cn": 4837,
       "checked_at": 1798112168
+    },
+    "2408:8676:8200::": {
+      "origins": [
+        4837
+      ],
+      "dom_cn": 4837,
+      "checked_at": 1798158005
     },
     "2408:8678:14ff::": {
       "origins": [
@@ -12073,14 +12087,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052697
+      "checked_at": 1798158000
     },
     "2408:8738:4000::": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052670
+      "checked_at": 1798157996
     },
     "2408:873c:6010::": {
       "origins": [
@@ -12115,14 +12129,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052708
+      "checked_at": 1798158003
     },
     "2408:874c:ffff::": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052710
+      "checked_at": 1798158004
     },
     "2408:874f:a000::": {
       "origins": [
@@ -12136,7 +12150,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052687
+      "checked_at": 1798157999
     },
     "2408:8756:c8fe::": {
       "origins": [
@@ -12150,7 +12164,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052665
+      "checked_at": 1798157994
     },
     "2408:875c::": {
       "origins": [
@@ -12164,7 +12178,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052666
+      "checked_at": 1798157995
     },
     "2408:8760:1::": {
       "origins": [
@@ -12234,7 +12248,7 @@
         134542
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052668
+      "checked_at": 1798157995
     },
     "2408:8a00:f000::": {
       "origins": [
@@ -12304,7 +12318,7 @@
         132525
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052667
+      "checked_at": 1798157996
     },
     "2409:801a:8a0::": {
       "origins": [
@@ -12374,7 +12388,7 @@
         56047
       ],
       "dom_cn": 58807,
-      "checked_at": 1798052671
+      "checked_at": 1798157997
     },
     "2409:8055:1::": {
       "origins": [
@@ -12486,7 +12500,7 @@
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052679
+      "checked_at": 1798157994
     },
     "2409:8c04:1003::": {
       "origins": [
@@ -12500,7 +12514,7 @@
         24547
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052665
+      "checked_at": 1798157994
     },
     "2409:8c0c:310::": {
       "origins": [
@@ -12521,7 +12535,7 @@
         134810
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052687
+      "checked_at": 1798157999
     },
     "2409:8c1e:75b0::": {
       "origins": [
@@ -12535,7 +12549,7 @@
         56046
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052697
+      "checked_at": 1798158003
     },
     "2409:8c34:2220::": {
       "origins": [
@@ -12549,7 +12563,7 @@
         56045
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052709
+      "checked_at": 1798158002
     },
     "2409:8c3c:900::": {
       "origins": [
@@ -12584,7 +12598,7 @@
         56047
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052672
+      "checked_at": 1798157997
     },
     "2409:8c50:a00::": {
       "origins": [
@@ -12626,7 +12640,7 @@
         139080
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052664
+      "checked_at": 1798157995
     },
     "2409:8c6c:550::": {
       "origins": [
@@ -12675,7 +12689,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052673
+      "checked_at": 1798157999
     },
     "240e:11:8001::": {
       "origins": [
@@ -12822,7 +12836,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052697
+      "checked_at": 1798158001
     },
     "240e:5e:4000::": {
       "origins": [
@@ -12852,6 +12866,13 @@
       "dom_cn": 4134,
       "checked_at": 1798138246
     },
+    "240e:623:4000::": {
+      "origins": [
+        140061
+      ],
+      "dom_cn": 4134,
+      "checked_at": 1798158005
+    },
     "240e:624:e000::": {
       "origins": [
         4134
@@ -12872,6 +12893,13 @@
       ],
       "dom_cn": 4134,
       "checked_at": 1798138221
+    },
+    "240e:670:8000::": {
+      "origins": [
+        4134
+      ],
+      "dom_cn": 4134,
+      "checked_at": 1798158003
     },
     "240e:6:8800::": {
       "origins": [
@@ -12906,14 +12934,14 @@
         137698
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052668
+      "checked_at": 1798157996
     },
     "240e:90:2006::": {
       "origins": [
         140061
       ],
       "dom_cn": 4134,
-      "checked_at": 1797985949
+      "checked_at": 1798158005
     },
     "240e:90c:a201::": {
       "origins": [
@@ -12927,7 +12955,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052696
+      "checked_at": 1798158000
     },
     "240e:914:15::": {
       "origins": [
@@ -12992,26 +13020,26 @@
       "dom_cn": 4134,
       "checked_at": 1798112157
     },
+    "240e:958:2004::": {
+      "origins": [
+        4134
+      ],
+      "dom_cn": 4134,
+      "checked_at": 1798157994
+    },
     "240e:95d:1904::": {
       "origins": [
         136194
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052670
-    },
-    "240e:960:200::": {
-      "origins": [
-        4134
-      ],
-      "dom_cn": 4134,
-      "checked_at": 1798138213
+      "checked_at": 1798157995
     },
     "240e:960:3601::": {
       "origins": [
         139201
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052712
+      "checked_at": 1798158003
     },
     "240e:96c:1100::": {
       "origins": [
@@ -13025,14 +13053,14 @@
         131325
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052698
+      "checked_at": 1798158001
     },
     "240e:97c:39::": {
       "origins": [
         58466
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052664
+      "checked_at": 1798157994
     },
     "240e:a5:8000::": {
       "origins": [
@@ -13067,7 +13095,7 @@
         63835
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052675
+      "checked_at": 1798157999
     },
     "240e:d6:6666::": {
       "origins": [
@@ -13151,14 +13179,14 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052693
+      "checked_at": 1798157999
     },
     "36.133.12.0": {
       "origins": [
         56047
       ],
       "dom_cn": 9808,
-      "checked_at": 1798052680
+      "checked_at": 1798157997
     },
     "36.133.60.0": {
       "origins": [
@@ -13181,12 +13209,12 @@
       "dom_cn": 9808,
       "checked_at": 1798072073
     },
-    "36.155.213.0": {
+    "36.155.201.0": {
       "origins": [
         56046
       ],
       "dom_cn": 9808,
-      "checked_at": 1798138217
+      "checked_at": 1798158000
     },
     "36.189.15.0": {
       "origins": [
@@ -13242,7 +13270,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052676
+      "checked_at": 1798157998
     },
     "42.59.0.0": {
       "origins": [
@@ -13277,7 +13305,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1797985950
+      "checked_at": 1798158005
     },
     "45.32.100.0": {
       "origins": [
@@ -13342,6 +13370,13 @@
       "dom_cn": 4837,
       "checked_at": 1798072066
     },
+    "58.212.179.0": {
+      "origins": [
+        134756
+      ],
+      "dom_cn": 4134,
+      "checked_at": 1798158001
+    },
     "58.22.104.0": {
       "origins": [
         4837
@@ -13354,7 +13389,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052698
+      "checked_at": 1798158001
     },
     "58.242.193.0": {
       "origins": [
@@ -13369,13 +13404,6 @@
       ],
       "dom_cn": 9929,
       "checked_at": 1798072071
-    },
-    "58.253.212.0": {
-      "origins": [
-        17816
-      ],
-      "dom_cn": 4837,
-      "checked_at": 1798138212
     },
     "58.32.4.0": {
       "origins": [
@@ -13403,21 +13431,21 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052710
+      "checked_at": 1798158004
     },
     "59.52.20.0": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798052702
+      "checked_at": 1798158004
     },
     "59.80.45.0": {
       "origins": [
         134542
       ],
       "dom_cn": 4837,
-      "checked_at": 1798052665
+      "checked_at": 1798157995
     },
     "60.12.119.0": {
       "origins": [
