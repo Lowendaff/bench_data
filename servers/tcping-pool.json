@@ -10,11 +10,11 @@
       "resolved_ip": "111.38.100.105",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 188.06,
+      "rtt_ms": 193.31,
       "failures": 0
     },
     {
@@ -26,11 +26,11 @@
       "resolved_ip": "111.38.192.218",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 189.32,
+      "rtt_ms": 198.6,
       "failures": 0
     },
     {
@@ -42,11 +42,11 @@
       "resolved_ip": "120.210.91.18",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 184.19,
+      "rtt_ms": 188.26,
       "failures": 0
     },
     {
@@ -55,14 +55,14 @@
       "host": "ah-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "39.145.18.113",
+      "resolved_ip": "39.145.24.48",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 187.73,
+      "rtt_ms": 193.08,
       "failures": 0
     },
     {
@@ -103,7 +103,7 @@
       "host": "ah-cm-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2409:8c28:600:306:8000:0:b00:31",
+      "resolved_ip": "2409:8c28:600:306:8000:0:b00:34",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -126,7 +126,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 459.5,
+      "rtt_ms": 409.35,
       "failures": 0
     },
     {
@@ -138,11 +138,11 @@
       "resolved_ip": "183.162.190.250",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 208.78,
+      "rtt_ms": 216.38,
       "failures": 0
     },
     {
@@ -154,11 +154,11 @@
       "resolved_ip": "60.168.111.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 238.73,
+      "rtt_ms": 254.82,
       "failures": 0
     },
     {
@@ -167,14 +167,14 @@
       "host": "ah-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "117.68.25.70",
+      "resolved_ip": "117.68.20.181",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": false,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 295.86,
+      "rtt_ms": 282.42,
       "failures": 0
     },
     {
@@ -234,11 +234,11 @@
       "resolved_ip": "112.122.225.106",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 208.25,
+      "rtt_ms": 205.88,
       "failures": 0
     },
     {
@@ -250,11 +250,11 @@
       "resolved_ip": "112.122.56.178",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 197.73,
+      "rtt_ms": 196.49,
       "failures": 0
     },
     {
@@ -266,11 +266,11 @@
       "resolved_ip": "58.242.193.30",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 213.05,
+      "rtt_ms": 208.2,
       "failures": 0
     },
     {
@@ -282,11 +282,11 @@
       "resolved_ip": "112.132.39.170",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 206.43,
+      "rtt_ms": 203.27,
       "failures": 0
     },
     {
@@ -327,7 +327,7 @@
       "host": "ah-cu-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2408:8719:6c00:12:8000:0:b00:24",
+      "resolved_ip": "2408:8719:6c00:12:8000:0:b00:22",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -346,11 +346,11 @@
       "resolved_ip": "111.13.60.33",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": false,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 189.84,
+      "rtt_ms": 194.67,
       "failures": 0
     },
     {
@@ -362,11 +362,11 @@
       "resolved_ip": "211.136.25.153",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 186.94,
+      "rtt_ms": 194.72,
       "failures": 0
     },
     {
@@ -382,7 +382,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 214.42,
+      "rtt_ms": 225.03,
       "failures": 0
     },
     {
@@ -394,11 +394,11 @@
       "resolved_ip": "211.136.25.153",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9981,
-      "rtt_ms": 630.74,
+      "ema_up": 0.9986,
+      "rtt_ms": 525.77,
       "failures": 0
     },
     {
@@ -423,7 +423,7 @@
       "host": "bj-cm-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2409:8c0c:310:2401::b00:79",
+      "resolved_ip": "2409:8c02:11c:38::b00:146",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -442,11 +442,11 @@
       "resolved_ip": "111.11.26.126",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 444.76,
+      "rtt_ms": 387.92,
       "failures": 0
     },
     {
@@ -458,11 +458,11 @@
       "resolved_ip": "111.13.60.33",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 192.29,
+      "rtt_ms": 198.96,
       "failures": 0
     },
     {
@@ -474,11 +474,11 @@
       "resolved_ip": "111.31.13.134",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 182.86,
+      "rtt_ms": 187.83,
       "failures": 0
     },
     {
@@ -488,14 +488,14 @@
       "port": 22,
       "source": "seed",
       "resolved_ip": "223.72.105.65",
-      "tcp_ok": true,
-      "tcp_mode": "rst",
-      "icmp_ok": true,
+      "tcp_ok": false,
+      "tcp_mode": "down",
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
-      "ema_up": 0.6952,
+      "ema_up": 0.5214,
       "rtt_ms": 415.04,
-      "failures": 0
+      "failures": 1
     },
     {
       "slot": "cn-bj-cn2-4809",
@@ -506,11 +506,11 @@
       "resolved_ip": "219.142.114.9",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4809,
       "ema_up": 0.9999,
-      "rtt_ms": 210.03,
+      "rtt_ms": 222.34,
       "failures": 0
     },
     {
@@ -522,7 +522,7 @@
       "resolved_ip": "219.142.211.23",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4809,
       "ema_up": 0.0,
@@ -538,11 +538,11 @@
       "resolved_ip": "219.141.150.166",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 203.47,
+      "rtt_ms": 220.37,
       "failures": 0
     },
     {
@@ -557,8 +557,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9815,
-      "rtt_ms": 216.6,
+      "ema_up": 0.9861,
+      "rtt_ms": 226.32,
       "failures": 0
     },
     {
@@ -570,11 +570,11 @@
       "resolved_ip": "110.43.121.158",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 248.61,
+      "rtt_ms": 253.46,
       "failures": 0
     },
     {
@@ -590,7 +590,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 212.74,
+      "rtt_ms": 222.92,
       "failures": 0
     },
     {
@@ -634,11 +634,11 @@
       "resolved_ip": "119.250.10.100",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 203.37,
+      "rtt_ms": 205.81,
       "failures": 0
     },
     {
@@ -650,11 +650,11 @@
       "resolved_ip": "61.135.214.54",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 198.16,
+      "rtt_ms": 199.38,
       "failures": 0
     },
     {
@@ -670,7 +670,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 1253.98,
+      "rtt_ms": 1256.17,
       "failures": 0
     },
     {
@@ -714,11 +714,11 @@
       "resolved_ip": "218.105.48.1",
       "tcp_ok": true,
       "tcp_mode": "rst",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9929,
       "ema_up": 0.9999,
-      "rtt_ms": 232.54,
+      "rtt_ms": 491.86,
       "failures": 0
     },
     {
@@ -730,7 +730,7 @@
       "resolved_ip": "221.220.51.246",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9929,
       "ema_up": 0.0,
@@ -746,11 +746,11 @@
       "resolved_ip": "218.201.1.249",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 220.02,
+      "rtt_ms": 227.92,
       "failures": 0
     },
     {
@@ -762,11 +762,11 @@
       "resolved_ip": "218.201.25.131",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 232.65,
+      "rtt_ms": 240.88,
       "failures": 0
     },
     {
@@ -810,11 +810,11 @@
       "resolved_ip": "222.181.15.28",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 246.72,
+      "rtt_ms": 260.7,
       "failures": 0
     },
     {
@@ -826,11 +826,11 @@
       "resolved_ip": "219.152.188.41",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 290.75,
+      "rtt_ms": 286.52,
       "failures": 0
     },
     {
@@ -874,11 +874,11 @@
       "resolved_ip": "113.204.250.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 217.25,
+      "rtt_ms": 214.07,
       "failures": 0
     },
     {
@@ -890,11 +890,11 @@
       "resolved_ip": "58.144.112.203",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 467.13,
+      "rtt_ms": 403.26,
       "failures": 0
     },
     {
@@ -938,11 +938,11 @@
       "resolved_ip": "112.50.250.58",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 182.67,
+      "rtt_ms": 188.5,
       "failures": 0
     },
     {
@@ -954,11 +954,11 @@
       "resolved_ip": "112.50.254.13",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 211.32,
+      "rtt_ms": 213.12,
       "failures": 0
     },
     {
@@ -970,11 +970,11 @@
       "resolved_ip": "112.50.254.17",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 199.3,
+      "rtt_ms": 203.51,
       "failures": 0
     },
     {
@@ -986,11 +986,11 @@
       "resolved_ip": "112.48.186.65",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 238.92,
+      "rtt_ms": 233.29,
       "failures": 0
     },
     {
@@ -1034,12 +1034,12 @@
       "resolved_ip": "120.39.183.250",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.2058,
+      "ema_up": 0.1544,
       "rtt_ms": 254.16,
-      "failures": 3
+      "failures": 4
     },
     {
       "slot": "cn-fj-ct",
@@ -1053,8 +1053,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.8959,
-      "rtt_ms": 210.47,
+      "ema_up": 0.9219,
+      "rtt_ms": 220.52,
       "failures": 0
     },
     {
@@ -1066,11 +1066,11 @@
       "resolved_ip": "61.154.8.38",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 203.9,
+      "rtt_ms": 213.81,
       "failures": 0
     },
     {
@@ -1082,11 +1082,11 @@
       "resolved_ip": "121.204.232.240",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 215.0,
+      "rtt_ms": 224.51,
       "failures": 0
     },
     {
@@ -1130,11 +1130,11 @@
       "resolved_ip": "58.22.104.28",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 200.59,
+      "rtt_ms": 202.56,
       "failures": 0
     },
     {
@@ -1146,11 +1146,11 @@
       "resolved_ip": "36.250.228.77",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 221.32,
+      "rtt_ms": 222.53,
       "failures": 0
     },
     {
@@ -1194,7 +1194,7 @@
       "resolved_ip": "120.240.20.10",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.0,
@@ -1210,7 +1210,7 @@
       "resolved_ip": "120.240.20.58",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.0,
@@ -1226,11 +1226,11 @@
       "resolved_ip": "183.235.59.38",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": false,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 210.51,
+      "rtt_ms": 219.93,
       "failures": 0
     },
     {
@@ -1246,7 +1246,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 216.12,
+      "rtt_ms": 222.62,
       "failures": 0
     },
     {
@@ -1262,7 +1262,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 218.85,
+      "rtt_ms": 226.93,
       "failures": 0
     },
     {
@@ -1322,11 +1322,11 @@
       "resolved_ip": "111.12.79.250",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 220.04,
+      "rtt_ms": 227.84,
       "failures": 0
     },
     {
@@ -1338,11 +1338,11 @@
       "resolved_ip": "183.235.59.38",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 210.81,
+      "rtt_ms": 219.8,
       "failures": 0
     },
     {
@@ -1354,12 +1354,12 @@
       "resolved_ip": "120.236.114.1",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
-      "ema_up": 0.0425,
+      "ema_up": 0.0319,
       "rtt_ms": 400.28,
-      "failures": 8
+      "failures": 9
     },
     {
       "slot": "cn-gd-cn2-4809",
@@ -1370,7 +1370,7 @@
       "resolved_ip": "116.6.125.25",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4809,
       "ema_up": 0.0,
@@ -1386,11 +1386,11 @@
       "resolved_ip": "113.108.72.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 249.2,
+      "rtt_ms": 258.71,
       "failures": 0
     },
     {
@@ -1402,11 +1402,11 @@
       "resolved_ip": "61.144.6.18",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 187.46,
+      "rtt_ms": 199.44,
       "failures": 0
     },
     {
@@ -1418,11 +1418,11 @@
       "resolved_ip": "14.22.119.35",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": false,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 199.2,
+      "rtt_ms": 209.76,
       "failures": 0
     },
     {
@@ -1434,11 +1434,11 @@
       "resolved_ip": "14.22.48.18",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9749,
-      "rtt_ms": 206.85,
+      "ema_up": 0.9812,
+      "rtt_ms": 213.2,
       "failures": 0
     },
     {
@@ -1498,11 +1498,11 @@
       "resolved_ip": "112.90.72.190",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 208.28,
+      "rtt_ms": 210.79,
       "failures": 0
     },
     {
@@ -1514,11 +1514,11 @@
       "resolved_ip": "218.107.8.18",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 203.24,
+      "rtt_ms": 204.93,
       "failures": 0
     },
     {
@@ -1530,11 +1530,11 @@
       "resolved_ip": "36.249.75.220",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 245.24,
+      "rtt_ms": 243.45,
       "failures": 0
     },
     {
@@ -1549,8 +1549,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.9266,
-      "rtt_ms": 228.72,
+      "ema_up": 0.9449,
+      "rtt_ms": 223.25,
       "failures": 0
     },
     {
@@ -1592,14 +1592,14 @@
       "port": 80,
       "source": "seed",
       "resolved_ip": "58.248.42.9",
-      "tcp_ok": true,
-      "tcp_mode": "rst",
-      "icmp_ok": true,
+      "tcp_ok": false,
+      "tcp_mode": "down",
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9929,
-      "ema_up": 0.7474,
+      "ema_up": 0.5605,
       "rtt_ms": 384.99,
-      "failures": 0
+      "failures": 1
     },
     {
       "slot": "cn-gs-cm",
@@ -1608,14 +1608,14 @@
       "port": 65499,
       "source": "taier",
       "resolved_ip": "111.11.132.78",
-      "tcp_ok": true,
-      "tcp_mode": "open",
-      "icmp_ok": true,
+      "tcp_ok": false,
+      "tcp_mode": "down",
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.3204,
+      "ema_up": 0.2403,
       "rtt_ms": 241.11,
-      "failures": 0
+      "failures": 1
     },
     {
       "slot": "cn-gs-cm",
@@ -1626,11 +1626,11 @@
       "resolved_ip": "111.11.139.62",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 197.73,
+      "rtt_ms": 203.9,
       "failures": 0
     },
     {
@@ -1642,11 +1642,11 @@
       "resolved_ip": "117.157.96.118",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 207.24,
+      "rtt_ms": 211.59,
       "failures": 0
     },
     {
@@ -1658,11 +1658,11 @@
       "resolved_ip": "117.156.11.228",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 205.7,
+      "rtt_ms": 210.53,
       "failures": 0
     },
     {
@@ -1722,11 +1722,11 @@
       "resolved_ip": "118.181.128.110",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 430.37,
+      "rtt_ms": 395.15,
       "failures": 0
     },
     {
@@ -1738,11 +1738,11 @@
       "resolved_ip": "118.181.131.6",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 229.26,
+      "rtt_ms": 238.81,
       "failures": 0
     },
     {
@@ -1752,14 +1752,14 @@
       "port": 65499,
       "source": "taier",
       "resolved_ip": "61.178.53.70",
-      "tcp_ok": false,
-      "tcp_mode": "down",
-      "icmp_ok": true,
+      "tcp_ok": true,
+      "tcp_mode": "open",
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.7499,
-      "rtt_ms": 230.72,
-      "failures": 1
+      "ema_up": 0.8124,
+      "rtt_ms": 239.63,
+      "failures": 0
     },
     {
       "slot": "cn-gs-ct",
@@ -1770,11 +1770,11 @@
       "resolved_ip": "113.142.39.64",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 217.57,
+      "rtt_ms": 232.01,
       "failures": 0
     },
     {
@@ -1834,11 +1834,11 @@
       "resolved_ip": "103.240.36.200",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 225.29,
+      "rtt_ms": 226.03,
       "failures": 0
     },
     {
@@ -1850,11 +1850,11 @@
       "resolved_ip": "115.85.229.7",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 231.94,
+      "rtt_ms": 231.45,
       "failures": 0
     },
     {
@@ -1866,11 +1866,11 @@
       "resolved_ip": "60.13.41.246",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 222.81,
+      "rtt_ms": 219.76,
       "failures": 0
     },
     {
@@ -1882,11 +1882,11 @@
       "resolved_ip": "116.176.34.49",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 211.58,
+      "rtt_ms": 213.97,
       "failures": 0
     },
     {
@@ -1946,11 +1946,11 @@
       "resolved_ip": "111.12.79.250",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 223.55,
+      "rtt_ms": 231.43,
       "failures": 0
     },
     {
@@ -1962,11 +1962,11 @@
       "resolved_ip": "36.136.125.169",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 217.56,
+      "rtt_ms": 225.13,
       "failures": 0
     },
     {
@@ -2010,11 +2010,11 @@
       "resolved_ip": "113.12.69.218",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 226.29,
+      "rtt_ms": 240.61,
       "failures": 0
     },
     {
@@ -2026,11 +2026,11 @@
       "resolved_ip": "171.111.157.174",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 210.15,
+      "rtt_ms": 220.36,
       "failures": 0
     },
     {
@@ -2074,11 +2074,11 @@
       "resolved_ip": "221.7.135.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 213.44,
+      "rtt_ms": 213.71,
       "failures": 0
     },
     {
@@ -2087,14 +2087,14 @@
       "host": "gx-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "112.90.211.228",
+      "resolved_ip": "182.90.241.48",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
-      "bgp_dom": null,
-      "ema_up": 0.9996,
-      "rtt_ms": 220.52,
+      "bgp_dom": 4837,
+      "ema_up": 0.9997,
+      "rtt_ms": 218.33,
       "failures": 0
     },
     {
@@ -2119,7 +2119,7 @@
       "host": "gx-cu-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2408:875c:3000:5:8000:0:b00:225",
+      "resolved_ip": "2408:875c:3000:5:8000:0:b00:226",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -2138,11 +2138,11 @@
       "resolved_ip": "211.139.1.6",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 225.47,
+      "rtt_ms": 234.64,
       "failures": 0
     },
     {
@@ -2154,11 +2154,11 @@
       "resolved_ip": "36.136.125.170",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 216.56,
+      "rtt_ms": 226.65,
       "failures": 0
     },
     {
@@ -2202,11 +2202,11 @@
       "resolved_ip": "202.101.65.38",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 303.84,
+      "rtt_ms": 289.65,
       "failures": 0
     },
     {
@@ -2218,11 +2218,11 @@
       "resolved_ip": "119.0.64.60",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 463.27,
+      "rtt_ms": 409.97,
       "failures": 0
     },
     {
@@ -2266,11 +2266,11 @@
       "resolved_ip": "221.13.22.18",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 219.41,
+      "rtt_ms": 218.86,
       "failures": 0
     },
     {
@@ -2282,11 +2282,11 @@
       "resolved_ip": "59.80.45.89",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 224.47,
+      "rtt_ms": 220.87,
       "failures": 0
     },
     {
@@ -2362,11 +2362,11 @@
       "resolved_ip": "211.142.193.117",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 186.23,
+      "rtt_ms": 191.34,
       "failures": 0
     },
     {
@@ -2378,11 +2378,11 @@
       "resolved_ip": "111.6.167.130",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 385.91,
+      "rtt_ms": 343.07,
       "failures": 0
     },
     {
@@ -2426,11 +2426,11 @@
       "resolved_ip": "171.8.150.138",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9719,
-      "rtt_ms": 245.81,
+      "ema_up": 0.9789,
+      "rtt_ms": 510.4,
       "failures": 0
     },
     {
@@ -2442,11 +2442,11 @@
       "resolved_ip": "1.194.160.249",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 227.06,
+      "rtt_ms": 232.9,
       "failures": 0
     },
     {
@@ -2490,11 +2490,11 @@
       "resolved_ip": "123.7.207.253",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 207.72,
+      "rtt_ms": 207.5,
       "failures": 0
     },
     {
@@ -2506,11 +2506,11 @@
       "resolved_ip": "182.120.191.242",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 213.88,
+      "rtt_ms": 212.78,
       "failures": 0
     },
     {
@@ -2522,11 +2522,11 @@
       "resolved_ip": "61.52.252.214",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 198.98,
+      "rtt_ms": 201.41,
       "failures": 0
     },
     {
@@ -2538,11 +2538,11 @@
       "resolved_ip": "221.15.71.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 206.75,
+      "rtt_ms": 206.53,
       "failures": 0
     },
     {
@@ -2602,11 +2602,11 @@
       "resolved_ip": "120.202.250.121",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 180.5,
+      "rtt_ms": 187.16,
       "failures": 0
     },
     {
@@ -2615,14 +2615,14 @@
       "host": "hb-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "111.48.110.71",
+      "resolved_ip": "111.48.110.50",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 192.32,
+      "rtt_ms": 203.31,
       "failures": 0
     },
     {
@@ -2666,11 +2666,11 @@
       "resolved_ip": "121.61.113.82",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 399.07,
+      "rtt_ms": 365.51,
       "failures": 0
     },
     {
@@ -2682,11 +2682,11 @@
       "resolved_ip": "202.103.10.66",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9749,
-      "rtt_ms": 222.52,
+      "ema_up": 0.9812,
+      "rtt_ms": 232.93,
       "failures": 0
     },
     {
@@ -2698,11 +2698,11 @@
       "resolved_ip": "58.49.169.102",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 211.79,
+      "rtt_ms": 221.56,
       "failures": 0
     },
     {
@@ -2718,7 +2718,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 209.93,
+      "rtt_ms": 224.2,
       "failures": 0
     },
     {
@@ -2748,7 +2748,7 @@
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
-      "bgp_dom": null,
+      "bgp_dom": 4134,
       "ema_up": 1.0,
       "rtt_ms": null,
       "failures": 0
@@ -2762,11 +2762,11 @@
       "resolved_ip": "210.51.215.58",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 196.53,
+      "rtt_ms": 199.14,
       "failures": 0
     },
     {
@@ -2775,14 +2775,14 @@
       "host": "hb-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "220.202.13.144",
+      "resolved_ip": "220.202.13.165",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 222.21,
+      "rtt_ms": 216.25,
       "failures": 0
     },
     {
@@ -2826,11 +2826,11 @@
       "resolved_ip": "111.11.26.126",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 444.76,
+      "rtt_ms": 387.92,
       "failures": 0
     },
     {
@@ -2839,14 +2839,14 @@
       "host": "he-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "111.62.113.2",
+      "resolved_ip": "111.63.63.207",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 201.08,
+      "rtt_ms": 204.83,
       "failures": 0
     },
     {
@@ -2890,11 +2890,11 @@
       "resolved_ip": "222.223.188.18",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 245.92,
+      "rtt_ms": 264.47,
       "failures": 0
     },
     {
@@ -2909,8 +2909,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.8627,
-      "rtt_ms": 452.21,
+      "ema_up": 0.897,
+      "rtt_ms": 402.55,
       "failures": 0
     },
     {
@@ -2958,7 +2958,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 205.07,
+      "rtt_ms": 205.38,
       "failures": 0
     },
     {
@@ -2967,14 +2967,14 @@
       "host": "he-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "110.249.198.53",
+      "resolved_ip": "110.249.198.60",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 214.39,
+      "rtt_ms": 215.7,
       "failures": 0
     },
     {
@@ -3018,11 +3018,11 @@
       "resolved_ip": "221.182.128.198",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 219.42,
+      "rtt_ms": 230.19,
       "failures": 0
     },
     {
@@ -3034,11 +3034,11 @@
       "resolved_ip": "111.29.59.149",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 481.49,
+      "rtt_ms": 423.69,
       "failures": 0
     },
     {
@@ -3082,11 +3082,11 @@
       "resolved_ip": "202.100.215.94",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 197.3,
+      "rtt_ms": 209.52,
       "failures": 0
     },
     {
@@ -3098,11 +3098,11 @@
       "resolved_ip": "119.147.122.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9996,
-      "rtt_ms": 275.37,
+      "ema_up": 0.9997,
+      "rtt_ms": 266.16,
       "failures": 0
     },
     {
@@ -3127,7 +3127,7 @@
       "host": "hi-ct-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "240e:97d:10:142a:8000:0:b00:93",
+      "resolved_ip": "240e:c2:1800:196:8000:0:b00:77",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -3146,11 +3146,11 @@
       "resolved_ip": "113.59.34.113",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 212.56,
+      "rtt_ms": 213.44,
       "failures": 0
     },
     {
@@ -3162,11 +3162,11 @@
       "resolved_ip": "153.0.233.43",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 226.16,
+      "rtt_ms": 224.75,
       "failures": 0
     },
     {
@@ -3210,11 +3210,11 @@
       "resolved_ip": "218.203.2.162",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 200.7,
+      "rtt_ms": 206.97,
       "failures": 0
     },
     {
@@ -3226,11 +3226,11 @@
       "resolved_ip": "218.203.2.166",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 207.24,
+      "rtt_ms": 213.78,
       "failures": 0
     },
     {
@@ -3242,11 +3242,11 @@
       "resolved_ip": "218.203.2.170",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 211.53,
+      "rtt_ms": 223.34,
       "failures": 0
     },
     {
@@ -3255,14 +3255,14 @@
       "host": "hl-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "111.32.145.159",
+      "resolved_ip": "111.42.192.218",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
-      "bgp_dom": null,
+      "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 546.53,
+      "rtt_ms": 467.06,
       "failures": 0
     },
     {
@@ -3303,7 +3303,7 @@
       "host": "hl-cm-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2409:8c02:11c:38::b00:146",
+      "resolved_ip": "2409:801a:3006:1a:8000:0:b00:35",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -3322,11 +3322,11 @@
       "resolved_ip": "112.100.10.234",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.883,
-      "rtt_ms": 300.05,
+      "ema_up": 0.9123,
+      "rtt_ms": 295.42,
       "failures": 0
     },
     {
@@ -3341,9 +3341,9 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.1624,
+      "ema_up": 0.1218,
       "rtt_ms": 258.94,
-      "failures": 3
+      "failures": 4
     },
     {
       "slot": "cn-hl-ct",
@@ -3354,11 +3354,11 @@
       "resolved_ip": "112.100.116.86",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 234.78,
+      "rtt_ms": 248.16,
       "failures": 0
     },
     {
@@ -3370,11 +3370,11 @@
       "resolved_ip": "42.185.158.176",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9407,
-      "rtt_ms": 310.26,
+      "ema_up": 0.9555,
+      "rtt_ms": 300.94,
       "failures": 0
     },
     {
@@ -3434,11 +3434,11 @@
       "resolved_ip": "1.57.212.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 237.64,
+      "rtt_ms": 237.65,
       "failures": 0
     },
     {
@@ -3450,11 +3450,11 @@
       "resolved_ip": "1.62.182.214",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 242.62,
+      "rtt_ms": 238.92,
       "failures": 0
     },
     {
@@ -3466,11 +3466,11 @@
       "resolved_ip": "122.156.191.50",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 227.74,
+      "rtt_ms": 227.48,
       "failures": 0
     },
     {
@@ -3482,11 +3482,11 @@
       "resolved_ip": "221.207.117.203",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 225.48,
+      "rtt_ms": 227.59,
       "failures": 0
     },
     {
@@ -3546,11 +3546,11 @@
       "resolved_ip": "111.8.9.141",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 478.0,
+      "rtt_ms": 423.73,
       "failures": 0
     },
     {
@@ -3562,11 +3562,11 @@
       "resolved_ip": "111.8.9.149",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 222.66,
+      "rtt_ms": 233.28,
       "failures": 0
     },
     {
@@ -3578,11 +3578,11 @@
       "resolved_ip": "111.8.9.157",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 224.44,
+      "rtt_ms": 233.97,
       "failures": 0
     },
     {
@@ -3598,7 +3598,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 245.9,
+      "rtt_ms": 249.31,
       "failures": 0
     },
     {
@@ -3642,11 +3642,11 @@
       "resolved_ip": "218.75.128.230",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 213.68,
+      "rtt_ms": 225.12,
       "failures": 0
     },
     {
@@ -3658,11 +3658,11 @@
       "resolved_ip": "218.76.140.70",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 409.47,
+      "rtt_ms": 369.94,
       "failures": 0
     },
     {
@@ -3678,7 +3678,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 276.27,
+      "rtt_ms": 270.54,
       "failures": 0
     },
     {
@@ -3738,11 +3738,11 @@
       "resolved_ip": "110.52.230.249",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 479.68,
+      "rtt_ms": 410.88,
       "failures": 0
     },
     {
@@ -3754,11 +3754,11 @@
       "resolved_ip": "110.52.92.134",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 206.31,
+      "rtt_ms": 207.26,
       "failures": 0
     },
     {
@@ -3770,11 +3770,11 @@
       "resolved_ip": "110.53.162.203",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 201.84,
+      "rtt_ms": 202.92,
       "failures": 0
     },
     {
@@ -3790,7 +3790,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 205.41,
+      "rtt_ms": 205.84,
       "failures": 0
     },
     {
@@ -3834,11 +3834,11 @@
       "resolved_ip": "111.26.16.139",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.8945,
-      "rtt_ms": 209.26,
+      "ema_up": 0.9209,
+      "rtt_ms": 214.0,
       "failures": 0
     },
     {
@@ -3850,11 +3850,11 @@
       "resolved_ip": "111.26.16.19",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.8945,
-      "rtt_ms": 212.01,
+      "ema_up": 0.9209,
+      "rtt_ms": 217.3,
       "failures": 0
     },
     {
@@ -3866,11 +3866,11 @@
       "resolved_ip": "111.26.16.67",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.8945,
-      "rtt_ms": 205.08,
+      "ema_up": 0.9209,
+      "rtt_ms": 208.46,
       "failures": 0
     },
     {
@@ -3882,11 +3882,11 @@
       "resolved_ip": "111.26.225.253",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.8945,
-      "rtt_ms": 205.25,
+      "ema_up": 0.9209,
+      "rtt_ms": 217.09,
       "failures": 0
     },
     {
@@ -3946,11 +3946,11 @@
       "resolved_ip": "123.172.239.248",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 227.47,
+      "rtt_ms": 243.41,
       "failures": 0
     },
     {
@@ -3962,11 +3962,11 @@
       "resolved_ip": "175.30.87.57",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 231.43,
+      "rtt_ms": 241.6,
       "failures": 0
     },
     {
@@ -3978,11 +3978,11 @@
       "resolved_ip": "219.150.21.93",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 239.02,
+      "rtt_ms": 254.4,
       "failures": 0
     },
     {
@@ -3994,11 +3994,11 @@
       "resolved_ip": "36.104.133.170",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 234.44,
+      "rtt_ms": 248.13,
       "failures": 0
     },
     {
@@ -4058,11 +4058,11 @@
       "resolved_ip": "119.52.142.210",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 228.28,
+      "rtt_ms": 226.96,
       "failures": 0
     },
     {
@@ -4077,9 +4077,9 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.3356,
+      "ema_up": 0.2517,
       "rtt_ms": 252.42,
-      "failures": 2
+      "failures": 3
     },
     {
       "slot": "cn-jl-cu",
@@ -4090,11 +4090,11 @@
       "resolved_ip": "221.9.126.14",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 233.77,
+      "rtt_ms": 232.46,
       "failures": 0
     },
     {
@@ -4106,11 +4106,11 @@
       "resolved_ip": "139.215.225.88",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 234.08,
+      "rtt_ms": 229.81,
       "failures": 0
     },
     {
@@ -4170,11 +4170,11 @@
       "resolved_ip": "112.21.187.90",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 178.49,
+      "rtt_ms": 182.99,
       "failures": 0
     },
     {
@@ -4186,11 +4186,11 @@
       "resolved_ip": "112.4.233.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 184.79,
+      "rtt_ms": 190.15,
       "failures": 0
     },
     {
@@ -4202,11 +4202,11 @@
       "resolved_ip": "183.207.81.142",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 179.99,
+      "rtt_ms": 185.38,
       "failures": 0
     },
     {
@@ -4215,14 +4215,14 @@
       "host": "js-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "36.155.201.108",
+      "resolved_ip": "36.155.201.171",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
-      "ema_up": 0.9992,
-      "rtt_ms": 515.44,
+      "ema_up": 0.9994,
+      "rtt_ms": 436.34,
       "failures": 0
     },
     {
@@ -4282,11 +4282,11 @@
       "resolved_ip": "218.2.122.246",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 236.74,
+      "rtt_ms": 252.75,
       "failures": 0
     },
     {
@@ -4298,11 +4298,11 @@
       "resolved_ip": "180.102.49.150",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 261.89,
+      "rtt_ms": 259.86,
       "failures": 0
     },
     {
@@ -4346,11 +4346,11 @@
       "resolved_ip": "58.240.44.42",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 196.26,
+      "rtt_ms": 193.81,
       "failures": 0
     },
     {
@@ -4359,14 +4359,14 @@
       "host": "js-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "59.83.208.160",
+      "resolved_ip": "59.83.208.215",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 202.48,
+      "rtt_ms": 201.23,
       "failures": 0
     },
     {
@@ -4410,11 +4410,11 @@
       "resolved_ip": "117.166.61.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 281.62,
+      "rtt_ms": 266.75,
       "failures": 0
     },
     {
@@ -4426,11 +4426,11 @@
       "resolved_ip": "120.203.120.238",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 197.91,
+      "rtt_ms": 204.24,
       "failures": 0
     },
     {
@@ -4442,11 +4442,11 @@
       "resolved_ip": "183.216.16.146",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 197.83,
+      "rtt_ms": 201.46,
       "failures": 0
     },
     {
@@ -4458,11 +4458,11 @@
       "resolved_ip": "117.169.96.226",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 198.79,
+      "rtt_ms": 202.5,
       "failures": 0
     },
     {
@@ -4522,11 +4522,11 @@
       "resolved_ip": "111.74.181.70",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9996,
-      "rtt_ms": 213.68,
+      "ema_up": 0.9997,
+      "rtt_ms": 223.01,
       "failures": 0
     },
     {
@@ -4538,11 +4538,11 @@
       "resolved_ip": "111.75.52.118",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 476.33,
+      "rtt_ms": 421.55,
       "failures": 0
     },
     {
@@ -4554,11 +4554,11 @@
       "resolved_ip": "59.52.20.90",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 214.44,
+      "rtt_ms": 223.88,
       "failures": 0
     },
     {
@@ -4570,11 +4570,11 @@
       "resolved_ip": "117.21.179.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 671.64,
+      "rtt_ms": 568.46,
       "failures": 0
     },
     {
@@ -4634,11 +4634,11 @@
       "resolved_ip": "113.195.247.130",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 458.9,
+      "rtt_ms": 394.49,
       "failures": 0
     },
     {
@@ -4650,11 +4650,11 @@
       "resolved_ip": "118.212.100.246",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 203.86,
+      "rtt_ms": 202.7,
       "failures": 0
     },
     {
@@ -4666,11 +4666,11 @@
       "resolved_ip": "171.34.10.46",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 199.24,
+      "rtt_ms": 199.04,
       "failures": 0
     },
     {
@@ -4682,11 +4682,11 @@
       "resolved_ip": "116.153.32.148",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 214.55,
+      "rtt_ms": 211.19,
       "failures": 0
     },
     {
@@ -4746,11 +4746,11 @@
       "resolved_ip": "112.54.3.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 220.05,
+      "rtt_ms": 220.56,
       "failures": 0
     },
     {
@@ -4762,11 +4762,11 @@
       "resolved_ip": "211.137.3.218",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 225.24,
+      "rtt_ms": 224.52,
       "failures": 0
     },
     {
@@ -4778,11 +4778,11 @@
       "resolved_ip": "211.140.211.90",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 226.73,
+      "rtt_ms": 232.01,
       "failures": 0
     },
     {
@@ -4794,11 +4794,11 @@
       "resolved_ip": "111.26.55.239",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
-      "ema_up": 0.8945,
-      "rtt_ms": 204.29,
+      "ema_up": 0.9209,
+      "rtt_ms": 209.01,
       "failures": 0
     },
     {
@@ -4858,11 +4858,11 @@
       "resolved_ip": "123.187.32.162",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 224.87,
+      "rtt_ms": 236.23,
       "failures": 0
     },
     {
@@ -4874,11 +4874,11 @@
       "resolved_ip": "219.149.59.86",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 240.84,
+      "rtt_ms": 247.08,
       "failures": 0
     },
     {
@@ -4888,14 +4888,14 @@
       "port": 65499,
       "source": "taier",
       "resolved_ip": "59.44.39.110",
-      "tcp_ok": false,
-      "tcp_mode": "down",
-      "icmp_ok": true,
+      "tcp_ok": true,
+      "tcp_mode": "open",
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.7499,
-      "rtt_ms": 237.84,
-      "failures": 1
+      "ema_up": 0.8124,
+      "rtt_ms": 251.06,
+      "failures": 0
     },
     {
       "slot": "cn-ln-ct",
@@ -4906,11 +4906,11 @@
       "resolved_ip": "42.202.219.238",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 303.41,
+      "rtt_ms": 299.88,
       "failures": 0
     },
     {
@@ -4970,11 +4970,11 @@
       "resolved_ip": "113.229.96.109",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 221.36,
+      "rtt_ms": 219.53,
       "failures": 0
     },
     {
@@ -4986,11 +4986,11 @@
       "resolved_ip": "116.139.47.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.9975,
-      "rtt_ms": 220.2,
+      "ema_up": 0.9981,
+      "rtt_ms": 219.21,
       "failures": 0
     },
     {
@@ -5002,11 +5002,11 @@
       "resolved_ip": "218.60.58.34",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 224.44,
+      "rtt_ms": 220.67,
       "failures": 0
     },
     {
@@ -5022,7 +5022,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 478.26,
+      "rtt_ms": 414.53,
       "failures": 0
     },
     {
@@ -5082,11 +5082,11 @@
       "resolved_ip": "111.56.17.194",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 199.69,
+      "rtt_ms": 203.87,
       "failures": 0
     },
     {
@@ -5098,11 +5098,11 @@
       "resolved_ip": "111.56.170.30",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 261.24,
+      "rtt_ms": 252.49,
       "failures": 0
     },
     {
@@ -5114,11 +5114,11 @@
       "resolved_ip": "111.56.183.18",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 202.0,
+      "rtt_ms": 207.51,
       "failures": 0
     },
     {
@@ -5130,11 +5130,11 @@
       "resolved_ip": "218.202.107.179",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 260.26,
+      "rtt_ms": 250.49,
       "failures": 0
     },
     {
@@ -5194,11 +5194,11 @@
       "resolved_ip": "123.178.113.38",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 503.92,
+      "rtt_ms": 442.69,
       "failures": 0
     },
     {
@@ -5210,11 +5210,11 @@
       "resolved_ip": "123.178.129.242",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 490.37,
+      "rtt_ms": 439.9,
       "failures": 0
     },
     {
@@ -5226,11 +5226,11 @@
       "resolved_ip": "123.178.211.250",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 224.89,
+      "rtt_ms": 238.75,
       "failures": 0
     },
     {
@@ -5242,11 +5242,11 @@
       "resolved_ip": "219.148.161.68",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 421.28,
+      "rtt_ms": 380.68,
       "failures": 0
     },
     {
@@ -5306,11 +5306,11 @@
       "resolved_ip": "1.27.109.10",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 242.39,
+      "rtt_ms": 236.84,
       "failures": 0
     },
     {
@@ -5322,11 +5322,11 @@
       "resolved_ip": "110.17.165.154",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 219.62,
+      "rtt_ms": 220.03,
       "failures": 0
     },
     {
@@ -5338,11 +5338,11 @@
       "resolved_ip": "116.113.69.194",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 209.1,
+      "rtt_ms": 211.92,
       "failures": 0
     },
     {
@@ -5354,11 +5354,11 @@
       "resolved_ip": "116.95.24.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 212.66,
+      "rtt_ms": 211.98,
       "failures": 0
     },
     {
@@ -5418,11 +5418,11 @@
       "resolved_ip": "211.138.62.126",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 203.61,
+      "rtt_ms": 209.94,
       "failures": 0
     },
     {
@@ -5434,11 +5434,11 @@
       "resolved_ip": "111.51.76.214",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 574.48,
+      "rtt_ms": 486.24,
       "failures": 0
     },
     {
@@ -5482,11 +5482,11 @@
       "resolved_ip": "222.75.162.202",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 260.98,
+      "rtt_ms": 276.89,
       "failures": 0
     },
     {
@@ -5498,11 +5498,11 @@
       "resolved_ip": "222.75.44.146",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 307.82,
+      "rtt_ms": 296.97,
       "failures": 0
     },
     {
@@ -5546,11 +5546,11 @@
       "resolved_ip": "42.63.1.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 209.81,
+      "rtt_ms": 210.5,
       "failures": 0
     },
     {
@@ -5562,11 +5562,11 @@
       "resolved_ip": "42.63.59.199",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 227.96,
+      "rtt_ms": 227.37,
       "failures": 0
     },
     {
@@ -5610,11 +5610,11 @@
       "resolved_ip": "111.12.161.182",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 210.49,
+      "rtt_ms": 215.12,
       "failures": 0
     },
     {
@@ -5626,11 +5626,11 @@
       "resolved_ip": "111.12.161.190",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 211.18,
+      "rtt_ms": 216.2,
       "failures": 0
     },
     {
@@ -5642,11 +5642,11 @@
       "resolved_ip": "111.12.209.82",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 215.27,
+      "rtt_ms": 222.27,
       "failures": 0
     },
     {
@@ -5658,11 +5658,11 @@
       "resolved_ip": "111.44.158.47",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 469.93,
+      "rtt_ms": 410.74,
       "failures": 0
     },
     {
@@ -5706,11 +5706,11 @@
       "resolved_ip": "118.213.155.38",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.8124,
-      "rtt_ms": 296.25,
+      "ema_up": 0.8593,
+      "rtt_ms": 291.75,
       "failures": 0
     },
     {
@@ -5722,11 +5722,11 @@
       "resolved_ip": "202.100.147.42",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 242.89,
+      "rtt_ms": 255.88,
       "failures": 0
     },
     {
@@ -5738,11 +5738,11 @@
       "resolved_ip": "220.167.161.213",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9749,
-      "rtt_ms": 236.2,
+      "ema_up": 0.9812,
+      "rtt_ms": 244.75,
       "failures": 0
     },
     {
@@ -5754,11 +5754,11 @@
       "resolved_ip": "118.213.159.253",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 252.99,
+      "rtt_ms": 255.42,
       "failures": 0
     },
     {
@@ -5818,11 +5818,11 @@
       "resolved_ip": "103.251.160.30",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 226.34,
+      "rtt_ms": 225.57,
       "failures": 0
     },
     {
@@ -5834,11 +5834,11 @@
       "resolved_ip": "103.251.161.110",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 234.08,
+      "rtt_ms": 228.48,
       "failures": 0
     },
     {
@@ -5850,11 +5850,11 @@
       "resolved_ip": "221.207.62.186",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 216.34,
+      "rtt_ms": 215.93,
       "failures": 0
     },
     {
@@ -5866,11 +5866,11 @@
       "resolved_ip": "43.242.183.150",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 230.82,
+      "rtt_ms": 227.5,
       "failures": 0
     },
     {
@@ -5930,11 +5930,11 @@
       "resolved_ip": "218.203.250.10",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 202.17,
+      "rtt_ms": 210.95,
       "failures": 0
     },
     {
@@ -5943,14 +5943,14 @@
       "host": "sc-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "36.133.60.2",
+      "resolved_ip": "36.133.60.1",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 466.31,
+      "rtt_ms": 411.12,
       "failures": 0
     },
     {
@@ -5975,12 +5975,12 @@
       "host": "sc-cm-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2409:8c44:2:ff16:8000:0:b00:87",
+      "resolved_ip": "2409:8c62:e10:32:8000:0:b00:99",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
-      "bgp_dom": 9808,
+      "bgp_dom": null,
       "ema_up": 1.0,
       "rtt_ms": null,
       "failures": 0
@@ -5994,11 +5994,11 @@
       "resolved_ip": "125.68.168.106",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 238.4,
+      "rtt_ms": 247.04,
       "failures": 0
     },
     {
@@ -6010,11 +6010,11 @@
       "resolved_ip": "182.151.203.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 251.69,
+      "rtt_ms": 265.02,
       "failures": 0
     },
     {
@@ -6026,11 +6026,11 @@
       "resolved_ip": "118.112.1.150",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 611.37,
+      "rtt_ms": 524.19,
       "failures": 0
     },
     {
@@ -6074,11 +6074,11 @@
       "resolved_ip": "119.6.195.146",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 208.8,
+      "rtt_ms": 210.7,
       "failures": 0
     },
     {
@@ -6090,11 +6090,11 @@
       "resolved_ip": "119.6.217.100",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 255.61,
+      "rtt_ms": 246.41,
       "failures": 0
     },
     {
@@ -6138,11 +6138,11 @@
       "resolved_ip": "111.14.190.122",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 188.23,
+      "rtt_ms": 192.53,
       "failures": 0
     },
     {
@@ -6154,11 +6154,11 @@
       "resolved_ip": "120.192.83.146",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 183.35,
+      "rtt_ms": 189.24,
       "failures": 0
     },
     {
@@ -6170,11 +6170,11 @@
       "resolved_ip": "211.137.200.82",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 185.34,
+      "rtt_ms": 189.58,
       "failures": 0
     },
     {
@@ -6183,14 +6183,14 @@
       "host": "sd-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "120.221.173.247",
+      "resolved_ip": "120.221.173.240",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.8124,
-      "rtt_ms": 203.03,
+      "ema_up": 0.8593,
+      "rtt_ms": 204.17,
       "failures": 0
     },
     {
@@ -6250,11 +6250,11 @@
       "resolved_ip": "144.123.147.150",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 206.07,
+      "rtt_ms": 220.1,
       "failures": 0
     },
     {
@@ -6266,11 +6266,11 @@
       "resolved_ip": "222.175.118.202",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9209,
-      "rtt_ms": 235.1,
+      "ema_up": 0.9407,
+      "rtt_ms": 237.5,
       "failures": 0
     },
     {
@@ -6280,14 +6280,14 @@
       "port": 65499,
       "source": "taier",
       "resolved_ip": "58.56.118.126",
-      "tcp_ok": false,
-      "tcp_mode": "down",
+      "tcp_ok": true,
+      "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.5099,
-      "rtt_ms": 287.59,
-      "failures": 2
+      "ema_up": 0.6324,
+      "rtt_ms": 294.5,
+      "failures": 0
     },
     {
       "slot": "cn-sd-ct",
@@ -6295,14 +6295,14 @@
       "host": "sd-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "140.249.80.219",
+      "resolved_ip": "140.249.80.197",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9164,
-      "rtt_ms": 255.87,
+      "ema_up": 0.9373,
+      "rtt_ms": 522.96,
       "failures": 0
     },
     {
@@ -6346,11 +6346,11 @@
       "resolved_ip": "112.253.25.102",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 209.81,
+      "rtt_ms": 207.37,
       "failures": 0
     },
     {
@@ -6362,11 +6362,11 @@
       "resolved_ip": "119.164.225.30",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 199.7,
+      "rtt_ms": 199.23,
       "failures": 0
     },
     {
@@ -6378,11 +6378,11 @@
       "resolved_ip": "123.129.205.78",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 476.85,
+      "rtt_ms": 406.18,
       "failures": 0
     },
     {
@@ -6391,14 +6391,14 @@
       "host": "sd-cu-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "61.179.132.179",
+      "resolved_ip": "61.179.132.188",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
-      "ema_up": 0.9992,
-      "rtt_ms": 513.17,
+      "ema_up": 0.9994,
+      "rtt_ms": 437.11,
       "failures": 0
     },
     {
@@ -6458,11 +6458,11 @@
       "resolved_ip": "117.135.123.34",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": false,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 176.79,
+      "rtt_ms": 185.76,
       "failures": 0
     },
     {
@@ -6471,14 +6471,14 @@
       "host": "eos-shanghai-1.cmecloud.cn",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "36.133.72.128",
+      "resolved_ip": "36.133.72.129",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 429.19,
+      "rtt_ms": 368.88,
       "failures": 0
     },
     {
@@ -6490,7 +6490,7 @@
       "resolved_ip": "120.204.34.85",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.0002,
@@ -6503,14 +6503,14 @@
       "host": "sh-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "117.185.117.117",
+      "resolved_ip": "117.185.117.109",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 182.17,
+      "rtt_ms": 183.98,
       "failures": 0
     },
     {
@@ -6535,7 +6535,7 @@
       "host": "sh-cm-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2409:8c20:5021:109:8000:0:b00:94",
+      "resolved_ip": "2409:8c28:c05:41:8000:0:b00:62",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -6554,11 +6554,11 @@
       "resolved_ip": "117.135.123.34",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 174.91,
+      "rtt_ms": 179.72,
       "failures": 0
     },
     {
@@ -6570,11 +6570,11 @@
       "resolved_ip": "183.207.81.142",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 177.88,
+      "rtt_ms": 183.7,
       "failures": 0
     },
     {
@@ -6586,7 +6586,7 @@
       "resolved_ip": "183.194.134.9",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.0,
@@ -6600,14 +6600,14 @@
       "port": 443,
       "source": "seed",
       "resolved_ip": "58.32.4.1",
-      "tcp_ok": true,
-      "tcp_mode": "rst",
-      "icmp_ok": true,
+      "tcp_ok": false,
+      "tcp_mode": "down",
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4809,
-      "ema_up": 0.9555,
+      "ema_up": 0.7166,
       "rtt_ms": 265.76,
-      "failures": 0
+      "failures": 1
     },
     {
       "slot": "cn-sh-cn2-4809",
@@ -6618,12 +6618,12 @@
       "resolved_ip": "58.32.4.1",
       "tcp_ok": false,
       "tcp_mode": "down",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4809,
-      "ema_up": 0.7055,
+      "ema_up": 0.5291,
       "rtt_ms": 350.9,
-      "failures": 1
+      "failures": 2
     },
     {
       "slot": "cn-sh-ct",
@@ -6634,11 +6634,11 @@
       "resolved_ip": "124.74.52.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 189.93,
+      "rtt_ms": 199.4,
       "failures": 0
     },
     {
@@ -6650,11 +6650,11 @@
       "resolved_ip": "101.94.166.1",
       "tcp_ok": true,
       "tcp_mode": "rst",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 230.54,
+      "rtt_ms": 247.41,
       "failures": 0
     },
     {
@@ -6670,7 +6670,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 197.26,
+      "rtt_ms": 205.59,
       "failures": 0
     },
     {
@@ -6679,14 +6679,14 @@
       "host": "sh-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "101.226.101.195",
+      "resolved_ip": "101.226.94.50",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
-      "bgp_dom": 4134,
+      "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 203.89,
+      "rtt_ms": 469.65,
       "failures": 0
     },
     {
@@ -6730,11 +6730,11 @@
       "resolved_ip": "153.37.154.66",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 217.75,
+      "rtt_ms": 211.94,
       "failures": 0
     },
     {
@@ -6746,11 +6746,11 @@
       "resolved_ip": "210.51.57.10",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 196.09,
+      "rtt_ms": 194.74,
       "failures": 0
     },
     {
@@ -6762,11 +6762,11 @@
       "resolved_ip": "58.246.163.108",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 605.48,
+      "rtt_ms": 499.73,
       "failures": 0
     },
     {
@@ -6810,11 +6810,11 @@
       "resolved_ip": "210.13.66.238",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9929,
       "ema_up": 0.9999,
-      "rtt_ms": 209.01,
+      "rtt_ms": 218.98,
       "failures": 0
     },
     {
@@ -6826,11 +6826,11 @@
       "resolved_ip": "210.13.66.238",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9929,
       "ema_up": 0.9999,
-      "rtt_ms": 207.6,
+      "rtt_ms": 216.81,
       "failures": 0
     },
     {
@@ -6858,11 +6858,11 @@
       "resolved_ip": "120.192.243.190",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 199.66,
+      "rtt_ms": 206.63,
       "failures": 0
     },
     {
@@ -6874,11 +6874,11 @@
       "resolved_ip": "218.200.36.30",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 209.59,
+      "rtt_ms": 213.14,
       "failures": 0
     },
     {
@@ -6922,11 +6922,11 @@
       "resolved_ip": "124.114.230.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 251.69,
+      "rtt_ms": 261.24,
       "failures": 0
     },
     {
@@ -6942,7 +6942,7 @@
       "bgp_ok": false,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 250.34,
+      "rtt_ms": 260.43,
       "failures": 0
     },
     {
@@ -6986,11 +6986,11 @@
       "resolved_ip": "113.200.71.206",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 469.92,
+      "rtt_ms": 402.44,
       "failures": 0
     },
     {
@@ -7006,7 +7006,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 208.62,
+      "rtt_ms": 208.31,
       "failures": 0
     },
     {
@@ -7050,11 +7050,11 @@
       "resolved_ip": "183.203.217.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 195.35,
+      "rtt_ms": 200.52,
       "failures": 0
     },
     {
@@ -7066,11 +7066,11 @@
       "resolved_ip": "183.201.125.187",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 286.88,
+      "rtt_ms": 271.4,
       "failures": 0
     },
     {
@@ -7114,11 +7114,11 @@
       "resolved_ip": "1.71.188.242",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 255.41,
+      "rtt_ms": 271.97,
       "failures": 0
     },
     {
@@ -7127,14 +7127,14 @@
       "host": "sx-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "113.24.210.59",
+      "resolved_ip": "113.24.210.58",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 505.7,
+      "rtt_ms": 521.87,
       "failures": 0
     },
     {
@@ -7178,11 +7178,11 @@
       "resolved_ip": "221.204.5.246",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 207.08,
+      "rtt_ms": 205.35,
       "failures": 0
     },
     {
@@ -7194,11 +7194,11 @@
       "resolved_ip": "121.30.176.154",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 778.84,
+      "rtt_ms": 896.21,
       "failures": 0
     },
     {
@@ -7242,11 +7242,11 @@
       "resolved_ip": "111.31.13.134",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 182.65,
+      "rtt_ms": 188.49,
       "failures": 0
     },
     {
@@ -7262,7 +7262,7 @@
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 189.67,
+      "rtt_ms": 199.73,
       "failures": 0
     },
     {
@@ -7306,11 +7306,11 @@
       "resolved_ip": "219.150.86.250",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 212.17,
+      "rtt_ms": 226.63,
       "failures": 0
     },
     {
@@ -7322,11 +7322,11 @@
       "resolved_ip": "221.238.15.10",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9918,
-      "rtt_ms": 217.34,
+      "ema_up": 0.9939,
+      "rtt_ms": 232.25,
       "failures": 0
     },
     {
@@ -7370,11 +7370,11 @@
       "resolved_ip": "61.136.26.162",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 199.79,
+      "rtt_ms": 199.78,
       "failures": 0
     },
     {
@@ -7386,11 +7386,11 @@
       "resolved_ip": "117.8.227.168",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 203.42,
+      "rtt_ms": 204.15,
       "failures": 0
     },
     {
@@ -7434,11 +7434,11 @@
       "resolved_ip": "117.191.14.118",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 58807,
       "ema_up": 0.9999,
-      "rtt_ms": 225.16,
+      "rtt_ms": 230.84,
       "failures": 0
     },
     {
@@ -7450,11 +7450,11 @@
       "resolved_ip": "36.189.15.245",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 229.38,
+      "rtt_ms": 232.6,
       "failures": 0
     },
     {
@@ -7479,12 +7479,12 @@
       "host": "xj-cm-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2409:8c70:3a10:2:8000:0:b00:73",
+      "resolved_ip": "2409:8c74:f100:414:8000:0:b00:85",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
-      "bgp_ok": false,
-      "bgp_dom": 4134,
+      "bgp_ok": true,
+      "bgp_dom": 9808,
       "ema_up": 1.0,
       "rtt_ms": null,
       "failures": 0
@@ -7498,11 +7498,11 @@
       "resolved_ip": "222.83.20.90",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 283.3,
+      "rtt_ms": 300.0,
       "failures": 0
     },
     {
@@ -7511,14 +7511,14 @@
       "host": "xj-ct-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "124.115.13.87",
+      "resolved_ip": "113.142.202.54",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
-      "ema_up": 0.8124,
-      "rtt_ms": 249.66,
+      "ema_up": 0.8593,
+      "rtt_ms": 256.67,
       "failures": 0
     },
     {
@@ -7543,7 +7543,7 @@
       "host": "xj-ct-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "240e:90:2006:2:8000:0:b00:84",
+      "resolved_ip": "240e:bf:b800:4115:8000:0:b00:95",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -7562,11 +7562,11 @@
       "resolved_ip": "60.13.133.150",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 231.81,
+      "rtt_ms": 234.57,
       "failures": 0
     },
     {
@@ -7578,11 +7578,11 @@
       "resolved_ip": "116.178.236.178",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 243.89,
+      "rtt_ms": 240.81,
       "failures": 0
     },
     {
@@ -7626,11 +7626,11 @@
       "resolved_ip": "111.11.210.96",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 233.92,
+      "rtt_ms": 239.06,
       "failures": 0
     },
     {
@@ -7642,11 +7642,11 @@
       "resolved_ip": "117.180.217.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 260.68,
+      "rtt_ms": 266.84,
       "failures": 0
     },
     {
@@ -7658,11 +7658,11 @@
       "resolved_ip": "221.179.228.29",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 232.67,
+      "rtt_ms": 239.82,
       "failures": 0
     },
     {
@@ -7671,14 +7671,14 @@
       "host": "xz-cm-v4.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "223.85.105.181",
+      "resolved_ip": "117.180.231.226",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 228.84,
+      "rtt_ms": 241.03,
       "failures": 0
     },
     {
@@ -7719,7 +7719,7 @@
       "host": "xz-cm-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2409:8c62:e10:32:8000:0:b00:99",
+      "resolved_ip": "2409:8c7e:0:18:8000:0:b00:227",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -7738,11 +7738,11 @@
       "resolved_ip": "124.31.210.30",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9894,
-      "rtt_ms": 310.41,
+      "ema_up": 0.992,
+      "rtt_ms": 309.14,
       "failures": 0
     },
     {
@@ -7754,11 +7754,11 @@
       "resolved_ip": "124.31.215.10",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 257.47,
+      "rtt_ms": 267.4,
       "failures": 0
     },
     {
@@ -7768,14 +7768,14 @@
       "port": 65499,
       "source": "taier",
       "resolved_ip": "124.31.223.116",
-      "tcp_ok": false,
-      "tcp_mode": "down",
-      "icmp_ok": true,
+      "tcp_ok": true,
+      "tcp_mode": "open",
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.7499,
-      "rtt_ms": 277.48,
-      "failures": 1
+      "ema_up": 0.8124,
+      "rtt_ms": 285.16,
+      "failures": 0
     },
     {
       "slot": "cn-xz-ct",
@@ -7786,11 +7786,11 @@
       "resolved_ip": "113.62.127.100",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9981,
-      "rtt_ms": 255.83,
+      "ema_up": 0.9986,
+      "rtt_ms": 268.67,
       "failures": 0
     },
     {
@@ -7850,11 +7850,11 @@
       "resolved_ip": "116.172.244.166",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 256.74,
+      "rtt_ms": 252.56,
       "failures": 0
     },
     {
@@ -7866,11 +7866,11 @@
       "resolved_ip": "116.172.244.174",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 266.31,
+      "rtt_ms": 265.12,
       "failures": 0
     },
     {
@@ -7882,11 +7882,11 @@
       "resolved_ip": "116.172.244.182",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 262.7,
+      "rtt_ms": 259.08,
       "failures": 0
     },
     {
@@ -7898,11 +7898,11 @@
       "resolved_ip": "116.172.153.99",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 253.37,
+      "rtt_ms": 252.42,
       "failures": 0
     },
     {
@@ -7962,11 +7962,11 @@
       "resolved_ip": "183.224.177.34",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9986,
-      "rtt_ms": 242.23,
+      "ema_up": 0.999,
+      "rtt_ms": 248.58,
       "failures": 0
     },
     {
@@ -7978,11 +7978,11 @@
       "resolved_ip": "183.224.193.246",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9986,
-      "rtt_ms": 239.7,
+      "ema_up": 0.999,
+      "rtt_ms": 247.51,
       "failures": 0
     },
     {
@@ -7994,11 +7994,11 @@
       "resolved_ip": "211.139.28.246",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
-      "ema_up": 0.9986,
-      "rtt_ms": 235.56,
+      "ema_up": 0.999,
+      "rtt_ms": 242.81,
       "failures": 0
     },
     {
@@ -8014,7 +8014,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 0.9999,
-      "rtt_ms": 235.92,
+      "rtt_ms": 242.55,
       "failures": 0
     },
     {
@@ -8078,7 +8078,7 @@
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 230.35,
+      "rtt_ms": 239.33,
       "failures": 0
     },
     {
@@ -8090,11 +8090,11 @@
       "resolved_ip": "218.63.127.254",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 311.87,
+      "rtt_ms": 299.04,
       "failures": 0
     },
     {
@@ -8109,8 +8109,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9996,
-      "rtt_ms": 223.26,
+      "ema_up": 0.9997,
+      "rtt_ms": 231.03,
       "failures": 0
     },
     {
@@ -8122,11 +8122,11 @@
       "resolved_ip": "106.60.4.70",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 364.71,
+      "rtt_ms": 337.24,
       "failures": 0
     },
     {
@@ -8186,11 +8186,11 @@
       "resolved_ip": "119.62.190.198",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 231.29,
+      "rtt_ms": 229.13,
       "failures": 0
     },
     {
@@ -8202,11 +8202,11 @@
       "resolved_ip": "119.62.211.54",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 243.45,
+      "rtt_ms": 240.17,
       "failures": 0
     },
     {
@@ -8218,11 +8218,11 @@
       "resolved_ip": "221.213.40.106",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 228.09,
+      "rtt_ms": 227.27,
       "failures": 0
     },
     {
@@ -8238,7 +8238,7 @@
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 225.75,
+      "rtt_ms": 224.14,
       "failures": 0
     },
     {
@@ -8279,7 +8279,7 @@
       "host": "yn-cu-v6.ip.zstaticcdn.com",
       "port": 443,
       "source": "zstatic",
-      "resolved_ip": "2408:877f:30:7:8000:0:b00:225",
+      "resolved_ip": "2408:8763:0:2c5:8000:0:b00:71",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -8298,11 +8298,11 @@
       "resolved_ip": "111.3.160.58",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 179.06,
+      "rtt_ms": 182.04,
       "failures": 0
     },
     {
@@ -8314,11 +8314,11 @@
       "resolved_ip": "111.3.73.102",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 192.5,
+      "rtt_ms": 204.11,
       "failures": 0
     },
     {
@@ -8330,11 +8330,11 @@
       "resolved_ip": "39.172.212.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 186.72,
+      "rtt_ms": 187.73,
       "failures": 0
     },
     {
@@ -8346,11 +8346,11 @@
       "resolved_ip": "112.13.92.194",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 9808,
       "ema_up": 0.9999,
-      "rtt_ms": 179.99,
+      "rtt_ms": 183.0,
       "failures": 0
     },
     {
@@ -8410,11 +8410,11 @@
       "resolved_ip": "115.231.243.182",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 209.13,
+      "rtt_ms": 219.74,
       "failures": 0
     },
     {
@@ -8426,11 +8426,11 @@
       "resolved_ip": "115.238.139.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
       "ema_up": 0.9999,
-      "rtt_ms": 231.45,
+      "rtt_ms": 232.3,
       "failures": 0
     },
     {
@@ -8445,8 +8445,8 @@
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9407,
-      "rtt_ms": 281.08,
+      "ema_up": 0.9555,
+      "rtt_ms": 273.79,
       "failures": 0
     },
     {
@@ -8458,11 +8458,11 @@
       "resolved_ip": "183.131.147.4",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4134,
-      "ema_up": 0.9894,
-      "rtt_ms": 278.71,
+      "ema_up": 0.992,
+      "rtt_ms": 267.73,
       "failures": 0
     },
     {
@@ -8522,11 +8522,11 @@
       "resolved_ip": "101.69.132.130",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 212.45,
+      "rtt_ms": 208.98,
       "failures": 0
     },
     {
@@ -8538,11 +8538,11 @@
       "resolved_ip": "123.157.105.246",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 208.94,
+      "rtt_ms": 204.88,
       "failures": 0
     },
     {
@@ -8554,11 +8554,11 @@
       "resolved_ip": "61.241.69.126",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 202.32,
+      "rtt_ms": 199.81,
       "failures": 0
     },
     {
@@ -8570,11 +8570,11 @@
       "resolved_ip": "60.12.119.66",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": 4837,
       "ema_up": 0.9999,
-      "rtt_ms": 203.33,
+      "rtt_ms": 200.88,
       "failures": 0
     },
     {
@@ -8631,14 +8631,14 @@
       "host": "au-mel-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.236.45.214",
+      "resolved_ip": "172.236.45.207",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 177.81,
+      "rtt_ms": 184.94,
       "failures": 0
     },
     {
@@ -8647,14 +8647,14 @@
       "host": "s3.ap-southeast-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.167.30",
+      "resolved_ip": "52.95.135.16",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 161.5,
+      "rtt_ms": 169.18,
       "failures": 0
     },
     {
@@ -8666,11 +8666,11 @@
       "resolved_ip": "108.61.212.117",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 168.46,
+      "rtt_ms": 172.8,
       "failures": 0
     },
     {
@@ -8679,7 +8679,7 @@
       "host": "s3.dualstack.ap-southeast-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:c000:80::305:a48d",
+      "resolved_ip": "2406:da60:c000:c0::305:a940",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -8711,14 +8711,14 @@
       "host": "br-gru-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.237.48.137",
+      "resolved_ip": "172.237.48.185",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 150.55,
+      "rtt_ms": 141.89,
       "failures": 0
     },
     {
@@ -8727,14 +8727,14 @@
       "host": "s3.sa-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.233.207",
+      "resolved_ip": "52.95.164.100",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 160.06,
+      "rtt_ms": 149.71,
       "failures": 0
     },
     {
@@ -8746,11 +8746,11 @@
       "resolved_ip": "216.238.98.118",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 158.96,
+      "rtt_ms": 148.6,
       "failures": 0
     },
     {
@@ -8759,7 +8759,7 @@
       "host": "s3.dualstack.sa-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:1f60:e000:40::305:e982",
+      "resolved_ip": "2600:1f60:e000:40::305:e943",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -8794,11 +8794,11 @@
       "resolved_ip": "108.61.210.117",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 138.13,
+      "rtt_ms": 127.69,
       "failures": 0
     },
     {
@@ -8810,11 +8810,11 @@
       "resolved_ip": "78.46.170.2",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 137.29,
+      "rtt_ms": 126.78,
       "failures": 0
     },
     {
@@ -8823,14 +8823,14 @@
       "host": "s3.eu-central-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.120.81",
+      "resolved_ip": "52.219.210.5",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 127.01,
+      "rtt_ms": 117.8,
       "failures": 0
     },
     {
@@ -8871,14 +8871,14 @@
       "host": "gb-lon-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.237.126.44",
+      "resolved_ip": "172.237.102.114",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 120.48,
+      "rtt_ms": 111.41,
       "failures": 0
     },
     {
@@ -8890,11 +8890,11 @@
       "resolved_ip": "108.61.196.101",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 122.88,
+      "rtt_ms": 113.88,
       "failures": 0
     },
     {
@@ -8903,14 +8903,14 @@
       "host": "s3.eu-west-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.245.51",
+      "resolved_ip": "52.95.144.25",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 115.66,
+      "rtt_ms": 108.98,
       "failures": 0
     },
     {
@@ -8935,7 +8935,7 @@
       "host": "s3.dualstack.eu-west-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2a05:d030:c000:c0::305:f69e",
+      "resolved_ip": "2a05:d030:c000:40::305:f598",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -8954,11 +8954,11 @@
       "resolved_ip": "43.132.105.206",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 179.37,
+      "rtt_ms": 189.57,
       "failures": 0
     },
     {
@@ -8970,11 +8970,11 @@
       "resolved_ip": "47.79.66.112",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 168.46,
+      "rtt_ms": 179.14,
       "failures": 0
     },
     {
@@ -8983,14 +8983,14 @@
       "host": "s3.ap-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.215.221",
+      "resolved_ip": "3.5.215.168",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 166.0,
+      "rtt_ms": 175.78,
       "failures": 0
     },
     {
@@ -8999,7 +8999,7 @@
       "host": "s3.dualstack.ap-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:e000:40::305:d693",
+      "resolved_ip": "2406:da60:e000:40::305:d6d7",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9018,11 +9018,11 @@
       "resolved_ip": "65.20.66.100",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 223.16,
+      "rtt_ms": 217.11,
       "failures": 0
     },
     {
@@ -9031,14 +9031,14 @@
       "host": "in-maa-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.235.17.138",
+      "resolved_ip": "172.232.118.140",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 216.13,
+      "rtt_ms": 215.98,
       "failures": 0
     },
     {
@@ -9047,14 +9047,14 @@
       "host": "s3.ap-south-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.211.47",
+      "resolved_ip": "52.219.62.5",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 223.72,
+      "rtt_ms": 220.83,
       "failures": 0
     },
     {
@@ -9079,7 +9079,7 @@
       "host": "s3.dualstack.ap-south-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:a000:40::305:d2ba",
+      "resolved_ip": "2406:da60:a000:c0::305:d53f",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9095,14 +9095,14 @@
       "host": "jp-osa-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.234.92.125",
+      "resolved_ip": "172.234.94.148",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 125.04,
+      "rtt_ms": 133.73,
       "failures": 0
     },
     {
@@ -9111,14 +9111,14 @@
       "host": "s3.ap-northeast-3.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.240.27",
+      "resolved_ip": "3.5.241.225",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 124.32,
+      "rtt_ms": 133.25,
       "failures": 0
     },
     {
@@ -9143,7 +9143,7 @@
       "host": "s3.dualstack.ap-northeast-3.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:6000:80::305:f098",
+      "resolved_ip": "2406:da60:6000:40::305:f169",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9162,11 +9162,11 @@
       "resolved_ip": "108.61.201.151",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 126.87,
+      "rtt_ms": 134.46,
       "failures": 0
     },
     {
@@ -9178,11 +9178,11 @@
       "resolved_ip": "47.79.81.66",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 124.35,
+      "rtt_ms": 133.5,
       "failures": 0
     },
     {
@@ -9191,14 +9191,14 @@
       "host": "s3.ap-northeast-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "16.15.59.93",
+      "resolved_ip": "52.219.163.120",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 118.0,
+      "rtt_ms": 126.44,
       "failures": 0
     },
     {
@@ -9223,7 +9223,7 @@
       "host": "s3.dualstack.ap-northeast-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da61:400c::100f:3a86",
+      "resolved_ip": "2406:da60:4000:40::305:9bb9",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9242,11 +9242,11 @@
       "resolved_ip": "149.129.12.20",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 140.11,
+      "rtt_ms": 149.52,
       "failures": 0
     },
     {
@@ -9255,14 +9255,14 @@
       "host": "s3.ap-northeast-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.186.4",
+      "resolved_ip": "3.5.186.211",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 142.9,
+      "rtt_ms": 151.87,
       "failures": 0
     },
     {
@@ -9274,11 +9274,11 @@
       "resolved_ip": "141.164.34.61",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 150.45,
+      "rtt_ms": 155.86,
       "failures": 0
     },
     {
@@ -9287,7 +9287,7 @@
       "host": "s3.dualstack.ap-northeast-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2406:da60:2000:40::305:ba42",
+      "resolved_ip": "2406:da60:2000:40::305:bb05",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9322,11 +9322,11 @@
       "resolved_ip": "108.61.198.102",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 124.82,
+      "rtt_ms": 116.82,
       "failures": 0
     },
     {
@@ -9338,11 +9338,11 @@
       "resolved_ip": "172.235.182.31",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 122.81,
+      "rtt_ms": 114.21,
       "failures": 0
     },
     {
@@ -9351,14 +9351,14 @@
       "host": "s3.nl-ams.scw.cloud",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "51.158.211.2",
+      "resolved_ip": "51.158.211.1",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 125.63,
+      "rtt_ms": 116.32,
       "failures": 0
     },
     {
@@ -9383,7 +9383,7 @@
       "host": "nl-ams-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:3c0e::2000:3eff:fe2d:eb1b",
+      "resolved_ip": "2600:3c0e::2000:abff:fe02:4f2b",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9399,14 +9399,14 @@
       "host": "s3.ap-southeast-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "52.219.184.12",
+      "resolved_ip": "16.15.51.112",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 187.13,
+      "rtt_ms": 195.61,
       "failures": 0
     },
     {
@@ -9418,11 +9418,11 @@
       "resolved_ip": "45.32.100.168",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 188.95,
+      "rtt_ms": 196.67,
       "failures": 0
     },
     {
@@ -9434,11 +9434,11 @@
       "resolved_ip": "5.223.7.195",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 192.25,
+      "rtt_ms": 198.87,
       "failures": 0
     },
     {
@@ -9479,14 +9479,14 @@
       "host": "ec2.ap-east-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "43.213.168.148",
+      "resolved_ip": "43.213.169.148",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 150.56,
+      "rtt_ms": 159.18,
       "failures": 0
     },
     {
@@ -9502,7 +9502,7 @@
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 158.61,
+      "rtt_ms": 166.27,
       "failures": 0
     },
     {
@@ -9511,14 +9511,14 @@
       "host": "s3.ap-east-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "3.5.198.202",
+      "resolved_ip": "3.5.197.214",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 149.15,
+      "rtt_ms": 157.83,
       "failures": 0
     },
     {
@@ -9562,11 +9562,11 @@
       "resolved_ip": "5.161.7.195",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 45.33,
+      "rtt_ms": 36.5,
       "failures": 0
     },
     {
@@ -9575,14 +9575,14 @@
       "host": "s3.us-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "16.15.245.77",
+      "resolved_ip": "16.15.212.19",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 41.91,
+      "rtt_ms": 33.09,
       "failures": 0
     },
     {
@@ -9591,14 +9591,14 @@
       "host": "us-iad-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.234.36.112",
+      "resolved_ip": "172.234.130.219",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 44.12,
+      "rtt_ms": 34.64,
       "failures": 0
     },
     {
@@ -9623,7 +9623,7 @@
       "host": "s3.dualstack.us-east-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:1f60:80a0:1::100f:f53e",
+      "resolved_ip": "2600:1f60:8080:1::100f:ecfa",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9642,11 +9642,11 @@
       "resolved_ip": "5.78.7.195",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 32.58,
+      "rtt_ms": 43.25,
       "failures": 0
     },
     {
@@ -9658,11 +9658,11 @@
       "resolved_ip": "108.61.219.200",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 33.85,
+      "rtt_ms": 38.66,
       "failures": 0
     },
     {
@@ -9671,14 +9671,14 @@
       "host": "us-lax-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.233.146.27",
+      "resolved_ip": "172.236.244.123",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 38.76,
+      "rtt_ms": 45.45,
       "failures": 0
     },
     {
@@ -9703,7 +9703,7 @@
       "host": "us-lax-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2a01:7e03::f03c:95ff:fe56:f62a",
+      "resolved_ip": "2a01:7e03::2000:2fff:fe9f:d466",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9722,11 +9722,11 @@
       "resolved_ip": "108.61.149.182",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 46.02,
+      "rtt_ms": 37.64,
       "failures": 0
     },
     {
@@ -9735,14 +9735,14 @@
       "host": "us-east-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "45.79.167.152",
+      "resolved_ip": "50.116.58.246",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 45.95,
+      "rtt_ms": 39.59,
       "failures": 0
     },
     {
@@ -9767,7 +9767,7 @@
       "host": "us-east-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:3c03::f03c:95ff:fe80:c133",
+      "resolved_ip": "2600:3c03::f03c:95ff:fe41:e181",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9783,14 +9783,14 @@
       "host": "s3.us-west-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "16.15.39.40",
+      "resolved_ip": "3.5.81.14",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 35.64,
+      "rtt_ms": 46.89,
       "failures": 0
     },
     {
@@ -9799,14 +9799,14 @@
       "host": "us-sea-1.linodeobjects.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "172.238.50.66",
+      "resolved_ip": "172.238.39.164",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 32.12,
+      "rtt_ms": 40.81,
       "failures": 0
     },
     {
@@ -9818,11 +9818,11 @@
       "resolved_ip": "108.61.194.105",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 30.93,
+      "rtt_ms": 42.0,
       "failures": 0
     },
     {
@@ -9831,7 +9831,7 @@
       "host": "s3.dualstack.us-west-2.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:1f61:4081::100f:21aa",
+      "resolved_ip": "2600:1f61:4083::100f:2361",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9866,11 +9866,11 @@
       "resolved_ip": "47.254.114.68",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 33.36,
+      "rtt_ms": 40.46,
       "failures": 0
     },
     {
@@ -9879,14 +9879,14 @@
       "host": "s3.us-west-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "16.15.4.131",
+      "resolved_ip": "16.15.1.135",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 32.88,
+      "rtt_ms": 40.44,
       "failures": 0
     },
     {
@@ -9898,11 +9898,11 @@
       "resolved_ip": "104.156.230.107",
       "tcp_ok": true,
       "tcp_mode": "open",
-      "icmp_ok": true,
+      "icmp_ok": false,
       "bgp_ok": true,
       "bgp_dom": null,
       "ema_up": 1.0,
-      "rtt_ms": 38.84,
+      "rtt_ms": 46.0,
       "failures": 0
     },
     {
@@ -9911,7 +9911,7 @@
       "host": "s3.dualstack.us-west-1.amazonaws.com",
       "port": 443,
       "source": "seed",
-      "resolved_ip": "2600:1f60:c000:80::100f:123",
+      "resolved_ip": "2600:1f60:c000:80::100f:3f",
       "tcp_ok": true,
       "tcp_mode": "open",
       "icmp_ok": false,
@@ -9944,7 +9944,7 @@
         139587
       ],
       "dom_cn": null,
-      "checked_at": 1798315894
+      "checked_at": 1798404216
     },
     "1.27.109.0": {
       "origins": [
@@ -9974,13 +9974,6 @@
       "dom_cn": 4134,
       "checked_at": 1798328567
     },
-    "101.226.101.0": {
-      "origins": [
-        4811
-      ],
-      "dom_cn": 4134,
-      "checked_at": 1798328563
-    },
     "101.227.43.0": {
       "origins": [
         4811
@@ -10007,7 +10000,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315890
+      "checked_at": 1798404212
     },
     "103.251.160.0": {
       "origins": [
@@ -10119,7 +10112,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315899
+      "checked_at": 1798404222
     },
     "110.43.121.0": {
       "origins": [
@@ -10175,7 +10168,7 @@
         24547
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315898
+      "checked_at": 1798404220
     },
     "111.12.161.0": {
       "origins": [
@@ -10231,7 +10224,7 @@
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315899
+      "checked_at": 1798404222
     },
     "111.3.160.0": {
       "origins": [
@@ -10269,6 +10262,13 @@
       "dom_cn": 9808,
       "checked_at": 1798385090
     },
+    "111.42.192.0": {
+      "origins": [
+        132525
+      ],
+      "dom_cn": 9808,
+      "checked_at": 1798404223
+    },
     "111.44.158.0": {
       "origins": [
         9808
@@ -10281,7 +10281,7 @@
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315896
+      "checked_at": 1798404218
     },
     "111.51.76.0": {
       "origins": [
@@ -10316,14 +10316,14 @@
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315894
+      "checked_at": 1798404215
     },
-    "111.62.113.0": {
+    "111.63.63.0": {
       "origins": [
         24547
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315897
+      "checked_at": 1798404220
     },
     "111.74.181.0": {
       "origins": [
@@ -10351,7 +10351,7 @@
         17897
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315900
+      "checked_at": 1798404224
     },
     "112.100.107.0": {
       "origins": [
@@ -10393,7 +10393,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315889
+      "checked_at": 1798404211
     },
     "112.21.187.0": {
       "origins": [
@@ -10477,7 +10477,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315895
+      "checked_at": 1798404222
     },
     "113.141.78.0": {
       "origins": [
@@ -10491,7 +10491,7 @@
         4835
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315889
+      "checked_at": 1798404212
     },
     "113.195.247.0": {
       "origins": [
@@ -10533,7 +10533,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315900
+      "checked_at": 1798404223
     },
     "113.62.127.0": {
       "origins": [
@@ -10561,7 +10561,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315890
+      "checked_at": 1798404212
     },
     "116.113.69.0": {
       "origins": [
@@ -10652,14 +10652,14 @@
         24445
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315894
+      "checked_at": 1798404215
     },
     "117.158.98.0": {
       "origins": [
         24445
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315894
+      "checked_at": 1798404216
     },
     "117.166.61.0": {
       "origins": [
@@ -10710,12 +10710,12 @@
       "dom_cn": 4134,
       "checked_at": 1798385090
     },
-    "117.68.25.0": {
+    "117.68.20.0": {
       "origins": [
         140083
       ],
       "dom_cn": 4837,
-      "checked_at": 1798350805
+      "checked_at": 1798404213
     },
     "117.8.227.0": {
       "origins": [
@@ -10743,7 +10743,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315889
+      "checked_at": 1798404211
     },
     "118.212.100.0": {
       "origins": [
@@ -10778,7 +10778,7 @@
         134763
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315899
+      "checked_at": 1798404222
     },
     "119.164.225.0": {
       "origins": [
@@ -10862,7 +10862,7 @@
         9808
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315896
+      "checked_at": 1798404218
     },
     "120.203.120.0": {
       "origins": [
@@ -10932,7 +10932,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315896
+      "checked_at": 1798404219
     },
     "122.13.24.0": {
       "origins": [
@@ -11009,7 +11009,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315895
+      "checked_at": 1798404217
     },
     "124.114.230.0": {
       "origins": [
@@ -11121,7 +11121,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798264861
+      "checked_at": 1798404224
     },
     "153.37.154.0": {
       "origins": [
@@ -11135,7 +11135,7 @@
         138169
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315891
+      "checked_at": 1798404213
     },
     "171.34.10.0": {
       "origins": [
@@ -11149,14 +11149,14 @@
         58563
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315897
+      "checked_at": 1798404219
     },
     "171.8.150.0": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315894
+      "checked_at": 1798404216
     },
     "172.237.48.0": {
       "origins": [
@@ -11184,7 +11184,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315895
+      "checked_at": 1798404217
     },
     "182.151.203.0": {
       "origins": [
@@ -11199,6 +11199,13 @@
       ],
       "dom_cn": 4134,
       "checked_at": 1797743463
+    },
+    "182.90.241.0": {
+      "origins": [
+        4837
+      ],
+      "dom_cn": 4837,
+      "checked_at": 1798404213
     },
     "183.131.147.0": {
       "origins": [
@@ -11303,7 +11310,7 @@
         151058
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315900
+      "checked_at": 1798404227
     },
     "202.101.158.0": {
       "origins": [
@@ -11317,14 +11324,14 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315893
+      "checked_at": 1798404214
     },
     "202.103.10.0": {
       "origins": [
         137266
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315896
+      "checked_at": 1798404219
     },
     "202.103.124.0": {
       "origins": [
@@ -11345,7 +11352,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315897
+      "checked_at": 1798404219
     },
     "210.51.57.0": {
       "origins": [
@@ -11394,7 +11401,7 @@
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315893
+      "checked_at": 1798404214
     },
     "211.139.145.0": {
       "origins": [
@@ -11422,7 +11429,7 @@
         9808
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315894
+      "checked_at": 1798404215
     },
     "216.238.98.0": {
       "origins": [
@@ -11485,7 +11492,7 @@
         132525
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315902
+      "checked_at": 1798404223
     },
     "218.203.250.0": {
       "origins": [
@@ -11555,7 +11562,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315898
+      "checked_at": 1798404223
     },
     "219.149.59.0": {
       "origins": [
@@ -11597,21 +11604,21 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315897
+      "checked_at": 1798404220
     },
     "221.13.22.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315893
+      "checked_at": 1798404219
     },
     "221.15.71.0": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315895
+      "checked_at": 1798404218
     },
     "221.179.228.0": {
       "origins": [
@@ -11625,7 +11632,7 @@
         9808
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315899
+      "checked_at": 1798404222
     },
     "221.204.5.0": {
       "origins": [
@@ -11681,7 +11688,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315891
+      "checked_at": 1798404213
     },
     "221.9.126.0": {
       "origins": [
@@ -11709,7 +11716,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315898
+      "checked_at": 1798404220
     },
     "222.247.30.0": {
       "origins": [
@@ -11877,7 +11884,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315897
+      "checked_at": 1798404220
     },
     "2408:8001:2000::": {
       "origins": [
@@ -11898,7 +11905,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798264860
+      "checked_at": 1798404212
     },
     "2408:8001:d002::": {
       "origins": [
@@ -11926,14 +11933,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315896
+      "checked_at": 1798404218
     },
     "2408:8625:9003::": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315896
+      "checked_at": 1798404218
     },
     "2408:862e:580b::": {
       "origins": [
@@ -11982,7 +11989,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315899
+      "checked_at": 1798404217
     },
     "2408:8676:8200::": {
       "origins": [
@@ -12038,21 +12045,21 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315898
+      "checked_at": 1798404222
     },
     "2408:871a:4800::": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315898
+      "checked_at": 1798404222
     },
     "2408:8720:806::": {
       "origins": [
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315896
+      "checked_at": 1798404219
     },
     "2408:8726:17ff::": {
       "origins": [
@@ -12136,7 +12143,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315898
+      "checked_at": 1798404221
     },
     "2408:8752:700::": {
       "origins": [
@@ -12157,14 +12164,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315892
+      "checked_at": 1798404214
     },
     "2408:875c::": {
       "origins": [
         140886
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315892
+      "checked_at": 1798404214
     },
     "2408:8760:110::": {
       "origins": [
@@ -12178,7 +12185,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315900
+      "checked_at": 1798404223
     },
     "2408:8763::": {
       "origins": [
@@ -12199,7 +12206,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315893
+      "checked_at": 1798404214
     },
     "2408:876e:3::": {
       "origins": [
@@ -12213,7 +12220,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315891
+      "checked_at": 1798404212
     },
     "2408:8776:1::": {
       "origins": [
@@ -12241,7 +12248,7 @@
         134542
       ],
       "dom_cn": 4837,
-      "checked_at": 1798264861
+      "checked_at": 1798404215
     },
     "2408:8a00:f000::": {
       "origins": [
@@ -12269,7 +12276,7 @@
         24547
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315900
+      "checked_at": 1798404220
     },
     "2409:800c:1::": {
       "origins": [
@@ -12304,14 +12311,21 @@
         132525
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315900
+      "checked_at": 1798404223
+    },
+    "2409:801a:3006::": {
+      "origins": [
+        132525
+      ],
+      "dom_cn": 9808,
+      "checked_at": 1798404224
     },
     "2409:801a:8a0::": {
       "origins": [
         132525
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315900
+      "checked_at": 1798404223
     },
     "2409:801e:802::": {
       "origins": [
@@ -12367,7 +12381,7 @@
         9808
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315897
+      "checked_at": 1798404219
     },
     "2409:8050::": {
       "origins": [
@@ -12395,7 +12409,7 @@
         9808
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315891
+      "checked_at": 1798404212
     },
     "2409:8060:8ea::": {
       "origins": [
@@ -12416,7 +12430,7 @@
         9808
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315892
+      "checked_at": 1798404215
     },
     "2409:8070:b::": {
       "origins": [
@@ -12514,14 +12528,14 @@
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315889
+      "checked_at": 1798404211
     },
     "2409:8c04:1003::": {
       "origins": [
         24547
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315898
+      "checked_at": 1798404220
     },
     "2409:8c0c:310::": {
       "origins": [
@@ -12577,14 +12591,14 @@
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315894
+      "checked_at": 1798404216
     },
     "2409:8c44::": {
       "origins": [
         24445
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315894
+      "checked_at": 1798404216
     },
     "2409:8c4c:e00::": {
       "origins": [
@@ -12605,28 +12619,28 @@
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315889
+      "checked_at": 1798404211
     },
     "2409:8c5c:110::": {
       "origins": [
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315891
+      "checked_at": 1798404213
     },
     "2409:8c5e:5000::": {
       "origins": [
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315899
+      "checked_at": 1798404222
     },
     "2409:8c5e:a0::": {
       "origins": [
         9808
       ],
       "dom_cn": 58807,
-      "checked_at": 1798315899
+      "checked_at": 1798404222
     },
     "2409:8c6c:550::": {
       "origins": [
@@ -12738,7 +12752,7 @@
         151058
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315900
+      "checked_at": 1798404222
     },
     "240e:43:8000::": {
       "origins": [
@@ -12780,35 +12794,35 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315890
+      "checked_at": 1798404212
     },
     "240e:4a:4100::": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315893
+      "checked_at": 1798404221
     },
     "240e:4b:1::": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315895
+      "checked_at": 1798404216
     },
     "240e:4c:5000::": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315898
+      "checked_at": 1798404221
     },
     "240e:4d:50ff::": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315897
+      "checked_at": 1798404219
     },
     "240e:4e:4000::": {
       "origins": [
@@ -12927,7 +12941,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315890
+      "checked_at": 1798404212
     },
     "240e:904:800::": {
       "origins": [
@@ -13004,14 +13018,14 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315895
+      "checked_at": 1798404217
     },
     "240e:951:2c10::": {
       "origins": [
         138169
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315891
+      "checked_at": 1798404213
     },
     "240e:960:200::": {
       "origins": [
@@ -13027,6 +13041,13 @@
       "dom_cn": 4134,
       "checked_at": 1798264871
     },
+    "240e:978:1226::": {
+      "origins": [
+        4134
+      ],
+      "dom_cn": 4134,
+      "checked_at": 1798404219
+    },
     "240e:979:9509::": {
       "origins": [
         131325
@@ -13041,26 +13062,19 @@
       "dom_cn": 4134,
       "checked_at": 1798385109
     },
-    "240e:97d:10::": {
-      "origins": [
-        134763
-      ],
-      "dom_cn": 4134,
-      "checked_at": 1798315900
-    },
     "240e:a5:8000::": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315891
+      "checked_at": 1798404213
     },
     "240e:b1:c802::": {
       "origins": [
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315898
+      "checked_at": 1798404221
     },
     "240e:bf:b800::": {
       "origins": [
@@ -13074,14 +13088,14 @@
         4835
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315890
+      "checked_at": 1798404212
     },
     "240e:c2:1800::": {
       "origins": [
         63835
       ],
       "dom_cn": 4134,
-      "checked_at": 1798264867
+      "checked_at": 1798404222
     },
     "240e:d6:6666::": {
       "origins": [
@@ -13193,7 +13207,7 @@
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798315891
+      "checked_at": 1798404212
     },
     "36.189.15.0": {
       "origins": [
@@ -13214,14 +13228,14 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315890
+      "checked_at": 1798404211
     },
-    "39.145.18.0": {
+    "39.145.24.0": {
       "origins": [
         9808
       ],
       "dom_cn": 9808,
-      "checked_at": 1798385090
+      "checked_at": 1798404212
     },
     "39.172.212.0": {
       "origins": [
@@ -13382,7 +13396,7 @@
         137266
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315896
+      "checked_at": 1798404219
     },
     "58.56.118.0": {
       "origins": [
@@ -13410,7 +13424,7 @@
         134542
       ],
       "dom_cn": 4837,
-      "checked_at": 1798264865
+      "checked_at": 1798404215
     },
     "60.12.119.0": {
       "origins": [
@@ -13431,7 +13445,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315890
+      "checked_at": 1798404212
     },
     "60.168.111.0": {
       "origins": [
@@ -13480,7 +13494,7 @@
         4134
       ],
       "dom_cn": 4134,
-      "checked_at": 1798315889
+      "checked_at": 1798404211
     },
     "61.179.132.0": {
       "origins": [
@@ -13494,7 +13508,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315898
+      "checked_at": 1798404221
     },
     "61.241.69.0": {
       "origins": [
@@ -13508,7 +13522,7 @@
         4837
       ],
       "dom_cn": 4837,
-      "checked_at": 1798315895
+      "checked_at": 1798404217
     },
     "65.20.66.0": {
       "origins": [
