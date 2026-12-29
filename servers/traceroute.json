@@ -52,7 +52,7 @@
       "group": "china",
       "name": "Beijing Mobile CMNET",
       "asn": 9808,
-      "ipv4": "ipv4.pek-9808.endpoint.nxtrace.org",
+      "ipv4": "bj-cm-v4.ip.zstaticcdn.com",
       "ipv6": "ipv6.pek-9808.endpoint.nxtrace.org",
       "default": true,
       "tcp": {
@@ -168,11 +168,11 @@
       "group": "china",
       "name": "Guangzhou Unicom 169",
       "asn": 4837,
-      "ipv4": "218.107.8.18",
+      "ipv4": "36.249.75.220",
       "ipv6": "ipv6.can-4837.endpoint.nxtrace.org",
       "default": true,
       "tcp": {
-        "ipv4": 65499
+        "ipv4": 443
       }
     },
     {
