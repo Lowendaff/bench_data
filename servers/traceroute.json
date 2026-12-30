@@ -52,7 +52,7 @@
       "group": "china",
       "name": "Beijing Mobile CMNET",
       "asn": 9808,
-      "ipv4": "ipv4.pek-9808.endpoint.nxtrace.org",
+      "ipv4": "bj-cm-v4.ip.zstaticcdn.com",
       "ipv6": "ipv6.pek-9808.endpoint.nxtrace.org",
       "default": true,
       "tcp": {
